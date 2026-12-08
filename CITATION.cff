@@ -12,3 +12,5 @@ keywords:
   - long cycles
   - flower snark
   - Lean
+doi: "10.5281/zenodo.24964431"
+repository-code: "https://github.com/thriller1982/multipartite-long-cycle-saturation"

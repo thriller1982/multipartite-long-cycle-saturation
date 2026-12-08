@@ -31,3 +31,7 @@ The comparison is with [Xu–He–Lu, public arXiv v2, Conjecture 6.4](https://a
 - The check scripts and literal inputs live in `checks/`. They do not substitute for the parameterized Lean theorems.
 
 Code and build tooling: [MIT](LICENSE). Original papers and narrative documentation: [CC BY 4.0](LICENSE-DOCS.md). See [CITATION.cff](CITATION.cff) for attribution.
+
+## Citation
+
+Cite the archived v1.0.0 proof package: [DOI 10.5281/zenodo.24964431](https://doi.org/10.5281/zenodo.24964431). The [GitHub v1.0.0 release](https://github.com/thriller1982/multipartite-long-cycle-saturation/releases/tag/v1.0.0) contains the same archive.
