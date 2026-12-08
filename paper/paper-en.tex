@@ -1,0 +1,99 @@
+% SPDX-License-Identifier: CC-BY-4.0
+% Copyright (c) 2026 thriller1982.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,booktabs,hyperref}
+\setmainfont{Latin Modern Roman}
+\hypersetup{hidelinks,pdftitle={Long-cycle saturation in balanced complete multipartite graphs},pdfauthor={thriller1982}}
+\newcommand{\sat}{\operatorname{sat}}
+\newcommand{\CC}{\mathcal C}
+\newcommand{\Host}{K_k^n}
+\title{Long-cycle saturation in balanced complete multipartite graphs:\\ lower bounds and exact families}
+\author{thriller1982\\ \small ORCID \href{https://orcid.org/0009-0005-9968-512X}{0009-0005-9968-512X}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(\CC_{\ge\ell}\) be the family of all cycles of order at least \(\ell\), and let \(\Host\) have \(k\) parts of size \(n\). For \(k\ge3\) and \(16\le\ell\le kn\), we prove a lower bound \(kn+\lceil\ell/4\rceil\) on the relative saturation number, strengthened by one when \(\ell\) is even. For each odd \(m\ge5\), fully subdivided flower snarks attain the bound at odd thresholds \(8m-1\). A two-copy subdivision of one edge, with appropriate bridge attachments, attains the strengthened bound at the tripartite thresholds \(8m\) for the same odd \(m\ge5\). We also give fixed exact cases and compare with Conjecture~6.4 in the publicly available arXiv v2 of Xu, He and Lu. The main statements are accompanied by kernel-checked Lean proofs.
+\end{abstract}
+
+\section{Setting and main results}
+A relative saturated graph \(G\) is a spanning subgraph of \(\Host\) which contains no cycle on at least \(\ell\) vertices, but gains such a cycle upon inserting any missing cross-part pair. The new cycle must use the inserted edge. Deleting it gives a simple path between the two endpoints with at least \(\ell\) vertices, or equivalently at least \(\ell-1\) edges; the converse is immediate. We count undirected edges once. Neither same-part pairs nor the single-cycle problem for \(C_\ell\) belong to the saturation test.
+
+Write \(s_\ell(k,n)=\sat(\Host,\CC_{\ge\ell})\). For \(k\ge3\) and \(16\le\ell\le kn\),
+\[
+ s_\ell(k,n)\ge kn+\lceil\ell/4\rceil+
+ \begin{cases}1,&\ell\text{ even},\\0,&\ell\text{ odd}.\end{cases}
+\]
+For every odd \(m\ge5\), the following are exact, not only bounds on the constructed graphs:
+\[
+\begin{aligned}
+ s_{8m-1}(k,n)&=kn+2m &&(3\le k\le6m,\quad n\ge4m),\\
+ s_{8m}(3,n)&=3n+2m+1 &&(n\ge6m-1).
+\end{aligned}
+\]
+Here and below an equality comprises a saturated witness and a matching lower bound for every saturated graph in the same host. The fixed cases are:
+\begin{center}
+\begin{tabular}{rlll}
+\toprule
+\(\ell\) & Parts & Minimum part size & \(s_\ell(k,n)\)\\
+\midrule
+19 & \(3\le k\le15\) & \(10\) & \(kn+5\)\\
+20 & \(k=3\) & \(14\) & \(3n+6\)\\
+33 & \(3\le k\le27\) & \(18\) & \(kn+9\)\\
+34 & \(k=3\) & \(26\) & \(3n+10\)\\
+53 & \(3\le k\le42\) & \(28\) & \(kn+14\)\\
+54 & \(k=3\) & \(41\) & \(3n+15\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{The lower bound: counting paths in a block}
+The following is the argument behind the formal lower-bound proof; the companion source contains the full finite graph reductions and case proofs. Saturation first implies connectivity: in disconnected components there is no path to witness an allowable missing pair. With three nonempty host parts such a pair always exists across components. Thus the cycle rank of \(G\) is \(\beta=e(G)-kn+1\). If \(\beta\ge\ell-7\), the desired non-strict bound follows directly for \(\ell\ge16\).
+
+For smaller rank there is a cyclic block \(B\) of order at least \(\ell\). Indeed, a smaller cyclic block of order \(b\) must be complete multipartite in its inherited colours: a path between points in the block cannot leave and return, and a cycle on that block alone is too short. Its minimum degree is at least two, giving rank at least \(b-3\). Two such blocks, chosen consecutive among cyclic blocks in the block tree, yield an allowable missing pair away from the intervening cut vertices. The connecting bridge segment has at most two edges, so a witnessing path forces the sum of the two block orders to be at least \(\ell-1\), and their ranks add to at least \(\ell-7\). If there is only one small cyclic block, the order assumption \(kn\ge\ell\) gives a bridge meeting it; a missing pair from the far side of that bridge forces that block to have at least \(\ell-1\) vertices. The bridge-path argument also excludes a tree: the endpoints of two successive bridges must have the same colour, a chain of three bridges is impossible, and a star cannot use all three parts under that colour condition.
+
+In \(B\), let \(X\) consist of vertices of block degree at least three. Suppress the degree-two chains to obtain a multigraph \(K\), and merge parallel edges to obtain its simple skeleton. Chain lengths are at most three. In particular, a three-edge chain must be accompanied by a direct edge with the same endpoints: the two shorter degree-two subpaths force the alternating colour pattern, and failing to have the direct edge creates an allowable missing pair without a long witness. The counting argument uses the number \(D\) of \emph{chains}, not merely the number of parallel bundles containing one.
+
+Write \(W,T\) for the counts of skeleton vertices of degree at least three and exactly two, \(M\) for the parallel excess, and \(\beta_0\) for the skeleton rank. Then \(|X|=W+T\), \(\beta(B)=\beta_0+M\) and \(W\le2(\beta_0-1)\). At a skeleton vertex \(z\) let \(p(z)\) be its incident parallel excess; \(\sum_zp(z)=2M\). A three-edge chain cannot have both ends of simple degree two and excess one. To see the obstruction, extend its bundle \(u,v\) to a segment \(a,u,v,b\) in the skeleton. Saturation forces equal colours on each distance-two pair; the two outer bundles must be direct edges. The two boundary vertices then have different colours, so the long inner route forces a direct edge \(ab\). The permitted missing pair from \(a\) to the second inner vertex of the three-edge chain still cannot be witnessed: an exterior \(a,b\) route, together with the five-edge inner route, would be too long in the original graph. The argument uses the two boundary vertices to control all exterior detours.
+
+Charge each three-edge chain to an endpoint with simple degree at least three, or with simple degree two and \(p(z)\ge2\). Capacities \(2p(z)\) and \(2(p(z)-1)\), respectively, are valid since a chain uses one parallel slot and \(p(z)\le2(p(z)-1)\) in the second case. Thus \(D\le4M-2T\) and
+\[
+ 2|X|+D\le 2W+4M\le 4\beta(B)-4.
+\]
+There are at least five vertices in \(X\): otherwise paths in \(B\) have at most fourteen vertices, forcing a complete multipartite block of high rank. If degree-two vertices occur, some degree-two vertex and some old vertex form a permitted missing pair. Otherwise any two degree-two vertices share a nonadjacent old vertex and hence have the same colour; at most two old vertices have a different colour, which leaves an old vertex in the common colour with degree at most two, a contradiction. A simple path from an old vertex to a degree-two vertex can use at most \(2|X|+D\) vertices. Each transition uses a single degree-two vertex by default, and a second one can only be charged to a distinct three-edge chain. Therefore \(\ell\le4\beta-4\). If there are no degree-two vertices, the degree sum of \(B\) gives a stronger inequality directly.
+
+\section{Why the even bound is strict}
+At \(\ell=4a\), hypothetical equality \(e=kn+a\) forces saturation of the charging inequality. A degree-two skeleton vertex with two charged chains would have to charge them on different bundles; otherwise the other endpoint could not meet its own charge requirement. Extending across these bundles gives a short serial segment whose overlapping distance-two and distance-three comparisons force a colour equality incompatible with a real direct edge. Thus \(D=0\), whence the suppressed graph is cubic. A bundle consisting of a direct edge plus a two-edge chain would force all other old vertices to have the colour of the intermediate vertex, by the Hamilton-length witness requirement. Its endpoints could then have no way to join the connected two-edge-chain skeleton. Consequently that skeleton is a full subdivision; all old vertices have one colour. Midpoints of incident old edges must have the same colour: a witness for crossing colours would project to a Hamilton path with those two old edges deleted and could be closed to a forbidden Hamilton cycle. Connectedness propagates this equality. A third-part vertex cannot attach to this uniquely cyclic block without demanding another path that projects to the same forbidden type.
+
+At \(\ell=4a+2\), equality with the non-strict bound forces a unique large cyclic block. Put \(N=|X|\), \(t=2\beta(B)-2-N\), and \(\delta=2t-D\); the path inequality gives \(0\le\delta\le2\). Refine the charge so a vertex of simple degree two with \(p(z)=2\) receives at most one charge. Different incident bundles are ruled out by the short serial segment comparison; if the two chains use one bundle, allocate them across its available endpoints. If \(d(z)\) is the allocated charge and \(c(z)\) the capacity above, then \(d(z)\le3(c(z)-d(z))\), so \(D\le3\delta\). When \(D=3\delta>0\), every nonzero charge occurs at an old vertex with simple degree two and \(p=d=3\); all other old vertices have multigraph degree three. For \(D\ge2\) and \(\delta=1\) this forces three chains at a single vertex, whereas a long old-to-old witnessing path must use all three and can use at most two. If \(\delta=2\), any witness between two old vertices is too short. All opposite-colour old pairs would therefore have to be direct edges, which conflicts with their degrees and the equality charge profile (the cases \(N=6,7\) are included at \(\ell=18\)). The remaining \(D=0,1\) cases use the colour constraints of a two-port region and the same impossibility of attaching a third part once the relevant block becomes bipartite. The exact mechanical splits are in the modules for the two even residues and the final \texttt{LowerResidueTwoMain} entry; our conclusion does not presume a matching upper bound at \(\ell=18\).
+
+\section{A common supply of old paths}
+For odd \(m\ge5\), let \(J_m\) have columns \((o_i,a_i,b_i,c_i)\), \(0\le i<m\); each centre \(o_i\) is joined to its three tips. Match the tips in successive columns by label, except at the last-to-first seam, where the \(b,c\) labels are interchanged. This is a simple cubic graph with \(r=4m\) vertices and \(3r/2\) edges. It is not Hamiltonian: a Hamilton cycle would use two spokes per column and four incident horizontal endpoints across its two seams. Odd \(m\) forces two selected horizontals at every seam. Following the two active lines and the empty lane through a column gives a transposition, since one active line stays put and the other changes lanes through the centre. The extra seam transposition makes the total permutation even. Fixing the empty lane then fixes both active lines, producing two cycles instead of one.
+
+For any two distinct marked edges \(f,g\), property \(P\) supplies a simple old path in \(J_m-\{f,g\}\) between their endpoints, with at least \(r-1\) vertices. For an old vertex \(x\) and a marked edge \(f\), property \(Q\) supplies a path in \(J_m-f\) from \(x\) to an endpoint, with \(r-1\) vertices if \(x\) is incident with \(f\) and \(r\) otherwise. Endpoints on either marked edge may be chosen by the witness. These are uniform assertions, not extrapolations from finite orders.
+
+\newpage
+Here is the certificate extension. Preserve the two marks and their local geometry, keeping short unmarked gaps and reducing longer gaps modulo four to a representative length in \(\{4,5,6,7\}\). The certificate sets contain 1,053 and 1,416 representative paths, respectively. The formal normalization accounts for rotations, the twisted seam, and incidence of the two marks. In a blank segment of length at least four, one of its second and third columns is fully visited because the path omits at most one vertex. This column avoids all marked endpoints and each of its vertices has path degree two. The two adjacent seams together carry four path edges, so one seam carries one or two active lines. In the one-line case an eight-vertex two-column route changes the lane, and a second such module returns it; for two lines a two-column module preserves both, following one direct horizontal and using both centres and the free lane for the other. Applying these modules gives a four-column insertion on either feasible seam. It preserves endpoints and simplicity, visits sixteen new vertices, and never introduces a deleted edge or changes incidence. Repeated insertion expands each normalized representative to its required gaps. The verified literal paths, the expansion, and non-Hamiltonicity are all used by the parameterized theorem.
+
+\section{From old paths to saturation}
+For an odd threshold \(2r-1\), subdivide each old edge once. Place the old vertices in part zero and distribute the \(3r/2\) midpoints cyclically among the other parts. For \(3\le k\le3r/2\) choose distinct midpoint roots, one outside each part: with midpoints indexed from zero, use index \(k-1\) for part zero and index \(c\bmod(k-1)\) for a nonzero part \(c\). Put all unused host vertices in as leaves on their part's root. A cycle projects to an old cycle and so has length at most \(2r-2\). Midpoint-to-midpoint paths obtained from \(P\) have at least \(2r-1\) vertices; for a nonincident old-to-midpoint pair, \(Q\) gives at least \(2r\). For incident pairs one still has \(2r-2\) vertices, which suffices when a leaf edge is prepended. With two leaves the roots are distinct, and appending the leaf edges to the midpoint path gives the requisite witness. There are \(3r\) subdivision edges and \(5r/2\) core vertices. Adding leaf edges preserves the difference \(e-v=r/2\).
+
+For threshold \(2r\) in three parts, place all old vertices in part zero, ordinary midpoints in part one, and replace one old edge by two length-two paths with same-part midpoints in part two. Put a relay in part zero on each of two distinct branches for parts one and two: the first relay attaches to an ordinary midpoint and the second to one of the two special midpoints. Part-zero leaves use another ordinary midpoint. If a path starts at a special midpoint and must reach an ordinary one, choose an endpoint of the special old edge outside the target old edge (simplicity guarantees one). Use the nonincident \(Q\) path from that old endpoint, routing through the other copy if it uses the special edge. This yields \(2r\) path vertices. Ordinary-to-ordinary midpoint pairs have \(2r-1\) by \(P\), and the two special copies have at least \(2r-1\) by incident \(Q\). Paths ending at a relay or leaf extend these paths by the appropriate one or two bridges; a same-branch root–leaf pair is already adjacent or lies in one part. A cycle is either the four-cycle of the two copies or projects to a simple old cycle. Thus no cycle reaches \(2r\). The doubled subdivision adds one to \(e-v\), yielding \(3n+r/2+1\); the core fits when \(n\ge\max(r+2,3r/2-1)\).
+
+The fixed pairs \(33/34\) and \(53/54\) use bases of orders \(18\) and \(28\) obtained by deleting one cubic vertex from each of two snarks and reconnecting their three ports (Petersen with Petersen and Petersen with \(J_5\)). A simple cycle crosses the three-edge cut zero or two times. If it has at least \(r-1\) vertices, then when it crosses it uses an entire side, giving a Hamilton cycle on that side's original snark after restoring the deleted vertex; a cycle staying on one side is too short. Here the base forbids cycles of order at least \(r-1\): the transfers run with path thresholds reduced by one old vertex, giving host thresholds \(2r-3\) and \(2r-2\). The certified paths are checked against the original edge tables; their counts are \(351+486\) and \(861+1176\). Cases 19 and 20 are the finite Petersen cases.
+
+\section{Literature boundary and verification}
+Conjecture~6.4 of the \emph{public arXiv v2} \cite{xu} concerns \(\ell>k\ge3\), \(\ell\ge6\) and sufficiently large \(n\). With \(q=\lfloor(\ell-2)/2\rfloor\), the prediction is \(kn-\ell+1+q^2+2(\ell-1-2q)q\). For \(\ell=8m\) its excess over \(kn\) is \((4m-1)^2-1\), not \(2m+1\); for \(\ell=8m-1\) it is \((4m-1)^2-3\), not \(2m\). For example, \(m=5\) gives a difference of \(349\) edges at \(\ell=40\) and \(348\) at \(\ell=39\). Each witness family is valid for arbitrarily large \(n\), so the difference does not rely on interpreting what counts as sufficiently large. We make no claim about the final journal text, corrections not inspected, or absolute priority. Exact values in the other parameter ranges, including general larger part counts at even thresholds and a matching construction at \(\ell=18\), are not settled by this paper.
+
+\texttt{Model.lean} uses \(\operatorname{Fin}(k)\times\operatorname{Fin}(n)\), with symmetric adjacency restricted to distinct first coordinates; \texttt{saturated} tests all permissible missing edges. \texttt{edgeCount} counts a canonical orientation of each undirected edge. The main entry points are audited in \texttt{Audit.lean}; a companion map gives exact names. The scripts run Lean 4.14.0 with \texttt{--trust=0}, only \texttt{Init} and shipped modules, and reject proof placeholders and unchecked evaluation. The certificate generators are not trusted by the proofs. Separate scripts recheck the finite path words and selected host graphs, including deliberately corrupted inputs. They do not establish the infinite families by enumeration.
+
+\paragraph{AI assistance and licensing.}
+AI tools assisted exploration, implementation, proof engineering and drafting. Mathematical claims are stated with their domains; the formal guarantee is confined to the shipped definitions and checked theorem statements. The code is MIT licensed. The original paper and documentation are CC BY 4.0; third-party works are cited and are not relicensed.
+
+\begin{thebibliography}{1}
+\bibitem{xu}
+Y. Xu, Z. He and M. Lu, \emph{Partite saturation number of cycles},
+\href{https://arxiv.org/html/2410.11194v2#S6}{arXiv:2410.11194v2}, November 9, 2024, \S6.
+\end{thebibliography}
+\end{document}

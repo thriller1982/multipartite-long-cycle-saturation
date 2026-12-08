@@ -1,0 +1,1988 @@
+Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)
+Fresh output; LEAN_PATH contains only this empty output and Lean toolchain Init; --trust=0 -j1 -M256.
+PASS 1 Model
+'LongCyclePartite.oddPolynomial' depends on axioms: [propext, Quot.sound]
+PASS 2 SaturationBridge
+SaturationBridge.lean:14:4: warning: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'LongCyclePartite.addEdge_closes' does not depend on any axioms
+'LongCyclePartite.saturated_of_path_witnesses' does not depend on any axioms
+'LongCyclePartite.oddEdges_less_than_conjectured' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 3 Alternating
+'LongCyclePartite.Alternating.path_right_right' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.Alternating.path_right_left' depends on axioms: [propext, Quot.sound]
+PASS 4 IndexPaths
+'LongCyclePartite.Alternating.finite_right_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.Alternating.finite_right_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 5 AlternatingCycles
+'LongCyclePartite.Alternating.alternating_balance' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.Alternating.finite_forbids_long_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 6 OddHost
+'LongCyclePartite.OddHost.support_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.OddHost.support_other_part' depends on axioms: [propext, Quot.sound]
+PASS 7 PathKit
+'LongCyclePartite.cycle_vertices_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.path_reverse' depends on axioms: [propext, Quot.sound]
+PASS 8 OddGraph
+PASS 9 OddSaturation
+OddSaturation.lean:55:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+OddSaturation.lean:56:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+OddSaturation.lean:75:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+OddSaturation.lean:76:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.OddHost.odd_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 10 OddEdges
+'LongCyclePartite.OddHost.edges_exact' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.OddHost.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 11 OneChord
+'LongCyclePartite.OneChord.forbids_long_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 12 EvenPaths
+'LongCyclePartite.OneChord.right_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.OneChord.missing_core_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 13 EvenGraph
+PASS 14 EvenSaturation
+EvenSaturation.lean:57:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+EvenSaturation.lean:58:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+EvenSaturation.lean:77:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+EvenSaturation.lean:78:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.EvenHost.even_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 15 EvenEdges
+'LongCyclePartite.EvenHost.nonleaf_iff_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.EvenHost.edges_exact' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.EvenHost.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 16 EvenTheorem
+'LongCyclePartite.EvenHost.count_matches_v2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.EvenHost.even_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.EvenHost.equality_does_not_force_omega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.EvenHost.even_v2_conjunction_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.EvenHost.chord_core_hits_shorter_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 17 MatchCore
+'LongCyclePartite.MatchCore.marks_nd' depends on axioms: [propext]
+'LongCyclePartite.MatchCore.closing_new' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.MatchCore.forbids' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 18 MatchBlocks
+'LongCyclePartite.MatchBlocks.nodup_weave' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.MatchBlocks.chain_weave' depends on axioms: [propext]
+PASS 19 MatchRoutes
+'LongCyclePartite.MatchRoutes.right_right_from_blocks' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.MatchRoutes.right_left_from_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 20 MatchPackets
+MatchPackets.lean:141:2: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.MatchPackets.same_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.MatchPackets.right_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.MatchPackets.distinct_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 21 MatchHost
+'LongCyclePartite.MatchHost.has_placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 22 MatchGraph
+PASS 23 MatchSaturation
+MatchSaturation.lean:58:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+MatchSaturation.lean:59:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+MatchSaturation.lean:78:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+MatchSaturation.lean:79:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.MatchHost.matching_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 24 MatchEdges
+'LongCyclePartite.MatchHost.edges_exact' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.MatchHost.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 25 MatchTheorem
+'LongCyclePartite.MatchHost.matching_core_hits_shorter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.MatchHost.concrete_v2_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.MatchHost.matching_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.MatchHost.strict_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.MatchHost.strict_odd_vs_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 26 SparseFlexGraph
+PASS 27 SparseFlexSaturation
+SparseFlexSaturation.lean:55:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+SparseFlexSaturation.lean:56:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+SparseFlexSaturation.lean:75:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+SparseFlexSaturation.lean:76:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.SparseFlex.transfer_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 28 SparseFlexEdges
+'LongCyclePartite.SparseFlex.edges_exact' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.SparseFlex.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 29 SparseGraph
+PASS 30 SparseSaturation
+SparseSaturation.lean:55:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+SparseSaturation.lean:56:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+SparseSaturation.lean:75:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+SparseSaturation.lean:76:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.SparseTransfer.transfer_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 31 SparseEdges
+'LongCyclePartite.SparseTransfer.edges_exact' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.SparseTransfer.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 32 FinCycleCheck
+'LongCyclePartite.FinCycleCheck.path_checked_at' depends on axioms: [propext]
+'LongCyclePartite.FinCycleCheck.forbids_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FinCycleCheck.forbids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FinCycleCheck.path_checked' depends on axioms: [propext]
+PASS 33 Odd19Graph
+'LongCyclePartite.Odd19.from_row' depends on axioms: [propext, Quot.sound]
+PASS 34 Odd19Rows0
+PASS 35 Odd19Rows1
+PASS 36 Odd19Rows2
+PASS 37 Odd19Rows3
+PASS 38 Odd19Rows4
+PASS 39 LowerPath
+LowerPath.lean:15:4: warning: unused variable `x`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'LongCyclePartite.LowerPath.paths_of_added_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.saturated_iff_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 40 LowerLocal
+'LongCyclePartite.LowerPath.degree_two_pair_same_part_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.three_edge_has_shortcut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.degree_two_pair_same_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 41 LowerCut
+'LongCyclePartite.LowerPath.detour_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 42 LowerNested
+'LongCyclePartite.LowerPath.nested_detour_forbids_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.nested_ports_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 43 QuarterBudget
+'LongCyclePartite.QuarterBudget.colored_shortcut_budget' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.QuarterBudget.universal_excess' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.QuarterBudget.even_case_defects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.QuarterBudget.even_equality_forces_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 44 LowerCharge
+'LongCyclePartite.LowerPath.length_le_high_and_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.charge_from_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 45 LowerWalk
+'LongCyclePartite.LowerPath.host_connectivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.reaches_an_end_avoiding' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 46 LowerEars
+'LongCyclePartite.LowerPath.ear_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.maximal_robust_captures' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 47 LowerBlocks
+'LongCyclePartite.LowerPath.maximal_robust_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.cycle_vertices_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 48 LowerFiniteBlocks
+'LongCyclePartite.LowerPath.exists_maximal_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.maximal_block_for_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 49 LowerWalkErase
+'LongCyclePartite.LowerPath.walk_has_simple_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 50 LowerBridges
+'LongCyclePartite.LowerPath.bridge_chain_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.short_bridge_ends_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.three_bridges_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 51 LowerSeparation
+'LongCyclePartite.LowerPath.robust_three_nonbridge' depends on axioms: [propext]
+'LongCyclePartite.LowerPath.nonbridge_has_maximal_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 52 LowerRank
+'LongCyclePartite.LowerPath.finite_rank_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 53 LowerDegree
+'LongCyclePartite.LowerPath.degree_sum' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.branch_count_with_rank' depends on axioms: [propext, Quot.sound]
+PASS 54 LowerSmallBlocks
+LowerSmallBlocks.lean:38:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.LowerPath.cross_edge_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.complete_part_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.small_block_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 55 LowerContact
+'LongCyclePartite.LowerPath.at_least_two_neighbors' depends on axioms: [propext]
+'LongCyclePartite.LowerPath.bridge_contact_captures_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.contact_block_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 56 LowerOverlap
+'LongCyclePartite.LowerPath.overlap_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.overlap_route_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 57 LowerConnector
+'LongCyclePartite.LowerPath.two_bridge_route_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.forced_bridge_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.one_bridge_route_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 58 LowerConnectorExist
+'LongCyclePartite.LowerPath.one_or_two_bridge_connector' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 59 LowerBlockCost
+'LongCyclePartite.LowerPath.small_block_edge_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.block_cost_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.bridge_contact_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 60 LowerUnionCost
+'LongCyclePartite.LowerPath.union_blocks_edge_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.different_parts_from_away_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 61 LowerLargeExist
+'LongCyclePartite.LowerPath.large_cyclic_block_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.saturated_has_cyclic_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.one_bridge_cross_nonedge' depends on axioms: [propext]
+'LongCyclePartite.LowerPath.two_bridge_cross_nonedge' depends on axioms: [propext]
+PASS 62 LowerCross
+'LongCyclePartite.LowerPath.high_low_allowed_in_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 63 LowerThreads
+'LongCyclePartite.LowerPath.robust_closed_after_delete' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.actual_block_no_three_lows' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 64 LowerThreadEnds
+'LongCyclePartite.LowerPath.actual_block_degree_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.actual_low_pair_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 65 LowerHighCount
+'LongCyclePartite.LowerPath.path_length_of_no_three_lows' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.actual_block_complete_if_few_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 66 LowerDense
+LowerDense.lean:117:10: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.LowerPath.large_block_dense_if_few_high_or_no_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 67 LowerLabels
+'LongCyclePartite.LowerPath.doubleTag_unique_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.doubleTag_cover_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 68 LowerInterface
+'LongCyclePartite.LowerPath.lower_from_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.quarter_lower_from_large_block_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 69 LowerActual
+'LongCyclePartite.LowerPath.lower_actual_block_from_rank_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.quarter_lower_from_rank_charging' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 70 LowerContract
+'LongCyclePartite.LowerPath.contract_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.actual_contracted_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.actual_contracted_min_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 71 SubdivCycle
+'LongCyclePartite.LowerPath.alternating_pair_projection' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.alternating_cycle_projection' depends on axioms: [propext, Quot.sound]
+PASS 72 PetersenData
+PASS 73 PetersenNoHamilton
+'LongCyclePartite.SparseTransfer.Petersen.no_hamilton' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 74 Odd19NoLong
+Odd19NoLong.lean:98:7: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+Odd19NoLong.lean:98:37: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.Odd19.no_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 75 Odd19Host
+'LongCyclePartite.Odd19.embed_injective' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.Odd19.support_elsewhere' depends on axioms: [propext, Quot.sound]
+PASS 76 LowerSerialPorts
+'LongCyclePartite.LowerPath.two_port_end_to_end_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.two_port_missing_same_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 77 LowerChargeList
+'LongCyclePartite.LowerPath.charges_sum' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.parallel_charge_from_lists' depends on axioms: [propext, Quot.sound]
+PASS 78 LowerBadFinish
+'LongCyclePartite.LowerPath.bad_serial_six_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 79 LowerIncidences
+'LongCyclePartite.LowerPath.neighborsIn_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.degree_eq_neighborsIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.degree_low_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 80 LowerThreadCount
+LowerThreadCount.lean:16:0: warning: automatically included section variable(s) unused in theorem 'LongCyclePartite.LowerPath.edge_partition':
+  [BEq V]
+  [LawfulBEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BEq V] [LawfulBEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+LowerThreadCount.lean:53:8: warning: automatically included section variable(s) unused in theorem '_private.LowerThreadCount.0.LongCyclePartite.LowerPath.linked_serial_sum':
+  [BEq V]
+  [LawfulBEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BEq V] [LawfulBEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+LowerThreadCount.lean:59:0: warning: automatically included section variable(s) unused in theorem 'LongCyclePartite.LowerPath.sum_constant_roster':
+  [BEq V]
+  [LawfulBEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BEq V] [LawfulBEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+LowerThreadCount.lean:73:30: warning: unused variable `sym`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'LongCyclePartite.LowerPath.degree_on_side' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.single_double_edges_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 81 LowerThreadRoster
+'LongCyclePartite.LowerPath.induced_edges_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.actual_thread_roster_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 82 LowerThreadFrames
+'LongCyclePartite.LowerPath.actual_local_threads_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 83 LowerFrameDegrees
+LowerFrameDegrees.lean:30:0: warning: automatically included section variable(s) unused in theorem 'LongCyclePartite.LowerPath.emitted_nodup':
+  [LawfulBEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LawfulBEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'LongCyclePartite.LowerPath.incidence_accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.incident_origin' does not depend on any axioms
+'LongCyclePartite.LowerPath.origins_unique' does not depend on any axioms
+PASS 84 LowerActualIncidence
+'LongCyclePartite.LowerPath.actual_thread_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 85 LowerBundleSplit
+'LongCyclePartite.LowerPath.splitLast_early_extra' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.key_injective_unordered' does not depend on any axioms
+PASS 86 LowerTrace
+LowerTrace.lean:47:5: warning: unused variable `sym`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'LongCyclePartite.LowerPath.contract_thread_iff' does not depend on any axioms
+'LongCyclePartite.LowerPath.direct_visible_for_double' does not depend on any axioms
+PASS 87 LowerSkeleton
+'LongCyclePartite.LowerPath.actual_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 88 LowerSkeletonDegrees
+LowerSkeletonDegrees.lean:105:0: warning: automatically included section variable(s) unused in theorem 'LongCyclePartite.LowerPath.countCharges_filter':
+  [LawfulBEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LawfulBEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'LongCyclePartite.LowerPath.Skeleton.simple_min_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.high_min_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.inject_assigned_to_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 89 LowerRankCharging
+'LongCyclePartite.LowerPath.actual_block_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.lower_actual_rank_charging' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 90 LowerBadArms
+'LongCyclePartite.LowerPath.bad_end_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 91 LowerNoBad
+'LongCyclePartite.LowerPath.exclude_actual_bad_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 92 LowerMain
+'LongCyclePartite.LowerPath.quarter_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.canonicalEdges_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.quarter_lower_edgeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 93 LowerExactCount
+'LongCyclePartite.LowerPath.exact_edgeCount_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 94 OddTheorem
+'LongCyclePartite.OddHost.odd_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.OddHost.core_hits_shorter_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 95 Odd19Theorem
+'LongCyclePartite.Odd19.petersen_odd19_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.Odd19.petersen_odd19_v2_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 96 FlowerPumpGadgets
+'LongCyclePartite.FlowerPump.one_wire_route' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerPump.two_wire_routes' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerPump.clean_cut' depends on axioms: [propext, Quot.sound]
+PASS 97 FlowerPumpFour
+'LongCyclePartite.FlowerPump.one_four_route' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerPump.two_four_routes' depends on axioms: [propext, Quot.sound]
+PASS 98 LowerEvenTight
+'LongCyclePartite.LowerPath.pointwise_from_equal_sums' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.tight_parallel_slot' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.tight_high_low_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 99 LowerEvenWitness
+'LongCyclePartite.LowerPath.actual_block_witness_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 100 LowerEvenDense
+'LongCyclePartite.LowerPath.large_block_dense_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 101 LowerEvenSlots
+'LongCyclePartite.LowerPath.actual_even_slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 102 LowerEvenSaturatedSlots
+'LongCyclePartite.LowerPath.full_charge_exhausts_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.tight_vertex_charges_every_extra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 103 LowerEvenOuterGate
+'LongCyclePartite.LowerPath.actual_even_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 104 LowerEvenDoubleRoles
+'LongCyclePartite.LowerPath.tight_double_slot_roles' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 105 EvenSerialPorts
+'LongCyclePartite.LowerPath.degree_roster_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.serial_run_distinct_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 106 EvenSerialFork
+'LongCyclePartite.LowerPath.serial_double_fork_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 107 EvenLegs
+'LongCyclePartite.LowerPath.actual_tight_leg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.distinct_legs_at_same_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 108 LowerEvenNoDouble
+'LongCyclePartite.LowerPath.tight_no_double_threads' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 109 LowerEvenOpen
+'LongCyclePartite.LowerPath.alternating_open_projection' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.alternating_odd_count' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.alternating_even_count' depends on axioms: [propext, Quot.sound]
+PASS 110 LowerEvenCorePath
+'LongCyclePartite.LowerPath.core_high_low_missing_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.tight_missing_projects_hamilton' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 111 LowerEvenMixedArm
+'LongCyclePartite.LowerPath.short_mixed_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 112 LowerEvenNoMixed
+'LongCyclePartite.LowerPath.tight_no_mixed_bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 113 LowerEvenMonoHigh
+'LongCyclePartite.LowerPath.tight_all_high_same_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.tight_true_cubic_and_no_extra_block_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 114 LowerEvenMonoLow
+LowerEvenMonoLow.lean:81:29: warning: unused variable `vn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+LowerEvenMonoLow.lean:84:5: warning: unused variable `empty`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'LongCyclePartite.LowerPath.shared_cubic_end_forbids_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.tight_low_neighbors_same_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 115 LowerEvenColors
+'LongCyclePartite.LowerPath.tight_all_low_same_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 116 LowerEvenBridgeRank
+'LongCyclePartite.LowerPath.equal_rank_external_edges_are_bridges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 117 LowerEvenBridgeContact
+'LongCyclePartite.LowerPath.third_vertex_bridge_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.bridge_contact_missing_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 118 Twin20Graph
+'LongCyclePartite.Twin20.from_row' depends on axioms: [propext, Quot.sound]
+PASS 119 Twin20Rows0
+PASS 120 Twin20Rows1
+PASS 121 Twin20Rows2
+PASS 122 Twin20Rows3
+PASS 123 Twin20Rows4
+PASS 124 Twin20Rows5
+PASS 125 Twin20Rows6
+PASS 126 Twin20NoLong
+Twin20NoLong.lean:149:7: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+Twin20NoLong.lean:149:37: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.Twin20.no_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 127 Twin20Theorem
+'LongCyclePartite.Twin20.finite_path' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.Twin20.petersen_twin_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 128 LowerEvenMain
+'LongCyclePartite.LowerPath.even_excess_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.even_excess_edgeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.petersen_twin20_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 129 TwinTransferCore
+'LongCyclePartite.TwinTransfer.find_external_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.labeled_edge' depends on axioms: [propext, Quot.sound]
+PASS 130 TwinInflate
+'LongCyclePartite.TwinTransfer.inflate' depends on axioms: [propext, Quot.sound]
+PASS 131 TwinCorePaths
+'LongCyclePartite.TwinTransfer.clean_old_far' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.TwinTransfer.clean_base_mids' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.TwinTransfer.clean_special_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.clean_special_twin' depends on axioms: [propext, Quot.sound]
+PASS 132 TwinRelayPaths
+'LongCyclePartite.TwinTransfer.all_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.relays_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 133 TwinCoreSupport
+'LongCyclePartite.TwinTransfer.all_leaf_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.all_support_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 134 TwinCycleProjection
+TwinCycleProjection.lean:132:7: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+TwinCycleProjection.lean:132:36: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.TwinTransfer.core_no_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 135 SparseTypedGraph
+PASS 136 SparseTypedSaturation
+SparseTypedSaturation.lean:55:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+SparseTypedSaturation.lean:56:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+SparseTypedSaturation.lean:75:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+SparseTypedSaturation.lean:76:6: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.SparseTyped.transfer_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 137 SparseTypedEdges
+'LongCyclePartite.SparseTyped.edges_exact' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.SparseTyped.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 138 TwinRoster
+'LongCyclePartite.TwinTransfer.edges_nd' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.TwinTransfer.edge_exact' depends on axioms: [propext, Quot.sound]
+PASS 139 TwinTransferMain
+'LongCyclePartite.TwinTransfer.twin_transfer_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.exact_even_from_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 140 FlowerBaseBridge
+FlowerBaseBridge.lean:42:56: warning: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+FlowerBaseBridge.lean:42:67: warning: unused variable `hj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+FlowerBaseBridge.lean:47:47: warning: unused variable `hi`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'LongCyclePartite.FlowerBase.flower_end_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.flower_no_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.flower_exact_from_path_properties' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 141 FlowerCertificateModel
+'LongCyclePartite.FlowerCertificates.scaled_path' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerCertificates.expected_contains' depends on axioms: [propext, Quot.sound]
+PASS 142 FlowerAgreement
+FlowerAgreement.lean:48:38: warning: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'LongCyclePartite.FlowerBase.marked_ends_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.adjacency_to_flower_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 143 FlowerQModel
+'LongCyclePartite.FlowerCertificates.q_scaled_path' depends on axioms: [propext, Quot.sound]
+PASS 144 FlowerBoundedPath
+FlowerBoundedPath.lean:84:7: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+FlowerBoundedPath.lean:84:35: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+FlowerBoundedPath.lean:99:7: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+FlowerBoundedPath.lean:99:35: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.FlowerBase.finite_marked_one_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.finite_marked_two_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 145 FlowerGapGeometry
+'LongCyclePartite.FlowerBase.unaffected_adjacent' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerBase.four_strip_adjacent' depends on axioms: [propext, Quot.sound]
+PASS 146 FlowerGapEnds
+'LongCyclePartite.FlowerBase.crossing_lanes' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerBase.gap_start_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.gap_end_edge' depends on axioms: [propext, Quot.sound]
+PASS 147 FlowerGapPatch
+'LongCyclePartite.FlowerBase.gap_insert_sep' depends on axioms: [propext, Quot.sound]
+PASS 148 FlowerInsertPath
+'LongCyclePartite.FlowerBase.InsertPath.expand_valid_path' depends on axioms: [propext, Quot.sound]
+PASS 149 FlowerGapSplice
+FlowerGapSplice.lean:13:7: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+FlowerGapSplice.lean:15:7: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LongCyclePartite.FlowerBase.splice_route_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.single_insert_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.dual_insert_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 150 FlowerCutCounting
+FlowerCutCounting.lean:10:0: warning: automatically included section variable(s) unused in theorem 'LongCyclePartite.FlowerBase.InsertPath.steps_nodup':
+  [BEq V]
+  [LawfulBEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BEq V] [LawfulBEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+FlowerCutCounting.lean:20:0: warning: automatically included section variable(s) unused in theorem 'LongCyclePartite.FlowerBase.InsertPath.steps_oriented':
+  [BEq V]
+  [LawfulBEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BEq V] [LawfulBEq V] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'LongCyclePartite.FlowerBase.InsertPath.internal_degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.InsertPath.degree_as_filter_roster' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.FlowerBase.InsertPath.not_two_omissions' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 151 FlowerGapMarked
+'LongCyclePartite.FlowerBase.splice_single_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.splice_two_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 152 FlowerCleanColumn
+'LongCyclePartite.FlowerBase.ordinary_clean_usable' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 153 FlowerCutLanes
+'LongCyclePartite.FlowerBase.count_lane_eq_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 154 FlowerCleanExtend
+'LongCyclePartite.FlowerBase.extend_on_usable_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.extend_at_complete_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 155 FlowerBlankRun
+'LongCyclePartite.FlowerBase.extend_in_blank_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 156 FlowerTurn
+'LongCyclePartite.FlowerBase.turn_inj' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerBase.turn_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 157 FlowerUnturn
+'LongCyclePartite.FlowerBase.turn_unturn' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerBase.unturn_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 158 FlowerAlign
+'LongCyclePartite.FlowerBase.align_two_columns' depends on axioms: [propext, Quot.sound]
+PASS 159 FlowerMarkCoords
+'LongCyclePartite.FlowerBase.turn_edge_to_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 160 FlowerLocalMarks
+'LongCyclePartite.FlowerBase.shift_local_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 161 FlowerWitnessGrow
+'LongCyclePartite.FlowerBase.witness_grow_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.witness_grow_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 162 FlowerCompact
+'LongCyclePartite.FlowerBase.compact_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 163 FlowerCertSame01
+PASS 164 FlowerCertSame02
+PASS 165 FlowerCertSame03
+PASS 166 FlowerCertSame04
+PASS 167 FlowerCertSame05
+PASS 168 FlowerCertSame12
+PASS 169 FlowerCertSame13
+PASS 170 FlowerCertSame14
+PASS 171 FlowerCertSame15
+PASS 172 FlowerCertSame23
+PASS 173 FlowerCertSame24
+PASS 174 FlowerCertSame25
+PASS 175 FlowerCertSame34
+PASS 176 FlowerCertSame35
+PASS 177 FlowerCertSame45
+PASS 178 FlowerCertSplit00
+PASS 179 FlowerCertSplit01
+PASS 180 FlowerCertSplit02
+PASS 181 FlowerCertSplit03
+PASS 182 FlowerCertSplit04
+PASS 183 FlowerCertSplit05
+PASS 184 FlowerCertSplit10
+PASS 185 FlowerCertSplit11
+PASS 186 FlowerCertSplit12
+PASS 187 FlowerCertSplit13
+PASS 188 FlowerCertSplit14
+PASS 189 FlowerCertSplit15
+PASS 190 FlowerCertSplit20
+PASS 191 FlowerCertSplit21
+
+Continuation: 2 independent modules max, 1 GiB aggregate Windows Job Object hard limit, Lean -j1 -M256 per worker.
+PASS 192 FlowerCertSplit23
+PASS 193 FlowerCertSplit22
+PASS 194 FlowerCertSplit25
+PASS 195 FlowerCertSplit24
+PASS 196 FlowerCertSplit30
+PASS 197 FlowerCertSplit31
+PASS 198 FlowerCertSplit33
+PASS 199 FlowerCertSplit32
+PASS 200 FlowerCertSplit35
+PASS 201 FlowerCertSplit34
+PASS 202 FlowerCertSplit40
+PASS 203 FlowerCertSplit41
+PASS 204 FlowerCertSplit43
+PASS 205 FlowerCertSplit42
+
+Continuation: 2 independent modules max, 1 GiB aggregate Windows Job Object hard limit, Lean -j1 -M256 per worker.
+PASS 206 FlowerCertSplit44
+PASS 207 FlowerCertSplit45
+PASS 208 FlowerCertSplit50
+PASS 209 FlowerCertSplit51
+PASS 210 FlowerCertSplit53
+PASS 211 FlowerCertSplit52
+PASS 212 FlowerCertSplit54
+PASS 213 FlowerCertSplit55
+PASS 214 FlowerQ0_0_0
+PASS 215 FlowerCertAll
+'LongCyclePartite.FlowerCertificates.finite_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 216 FlowerQ0_0_1
+PASS 217 FlowerQ0_0_2
+PASS 218 FlowerQ0_0_3
+PASS 219 FlowerPShapes
+'LongCyclePartite.FlowerBase.normalized_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 220 FlowerQ0_0_4
+PASS 221 FlowerQ0_0_5
+PASS 222 FlowerQ0_1_0
+PASS 223 FlowerQ0_1_1
+PASS 224 FlowerQ0_1_2
+PASS 225 FlowerQ0_1_3
+PASS 226 FlowerQ0_1_4
+PASS 227 FlowerQ0_1_5
+PASS 228 FlowerQ0_2_0
+PASS 229 FlowerQ0_2_1
+PASS 230 FlowerQ0_2_2
+PASS 231 FlowerQ0_2_3
+PASS 232 FlowerQ0_2_4
+PASS 233 FlowerQ0_2_5
+PASS 234 FlowerQ0_3_0
+PASS 235 FlowerQ0_3_1
+PASS 236 FlowerQ0_3_2
+PASS 237 FlowerQ0_3_3
+PASS 238 FlowerQ0_3_4
+PASS 239 FlowerQ0_3_5
+PASS 240 FlowerQ1_0_0
+PASS 241 FlowerQ1_0_1
+PASS 242 FlowerQ1_0_2
+PASS 243 FlowerQ1_0_3
+PASS 244 FlowerQ1_0_5
+PASS 245 FlowerQ1_0_4
+PASS 246 FlowerQ1_1_0
+PASS 247 FlowerQ1_1_1
+PASS 248 FlowerQ1_1_2
+PASS 249 FlowerQ1_1_3
+PASS 250 FlowerQ1_1_4
+PASS 251 FlowerQ1_1_5
+PASS 252 FlowerQ1_2_0
+PASS 253 FlowerQ1_2_1
+PASS 254 FlowerQ1_2_2
+PASS 255 FlowerQ1_2_3
+PASS 256 FlowerQ1_2_4
+PASS 257 FlowerQ1_2_5
+PASS 258 FlowerQ1_3_0
+PASS 259 FlowerQ1_3_1
+PASS 260 FlowerQ1_3_2
+PASS 261 FlowerQ1_3_3
+PASS 262 FlowerQ1_3_4
+PASS 263 FlowerQ1_3_5
+PASS 264 FlowerQ2_0_1
+PASS 265 FlowerQ2_0_0
+PASS 266 FlowerQ2_0_3
+PASS 267 FlowerQ2_0_2
+PASS 268 FlowerQ2_0_5
+PASS 269 FlowerQ2_0_4
+PASS 270 FlowerQ2_1_0
+PASS 271 FlowerQ2_1_1
+PASS 272 FlowerQ2_1_2
+PASS 273 FlowerQ2_1_3
+PASS 274 FlowerQ2_1_4
+PASS 275 FlowerQ2_1_5
+PASS 276 FlowerQ2_2_0
+PASS 277 FlowerQ2_2_1
+PASS 278 FlowerQ2_2_2
+PASS 279 FlowerQ2_2_3
+PASS 280 FlowerQ2_2_4
+PASS 281 FlowerQ2_2_5
+PASS 282 FlowerQ2_3_0
+PASS 283 FlowerQ2_3_1
+PASS 284 FlowerQ2_3_2
+PASS 285 FlowerQ2_3_3
+PASS 286 FlowerQ2_3_5
+PASS 287 FlowerQ2_3_4
+PASS 288 OddSubdivisionCycle
+'LongCyclePartite.TwinTransfer.OddSubdivision.no_long' depends on axioms: [propext, Quot.sound]
+PASS 289 FlowerQAll
+'LongCyclePartite.FlowerCertificates.q_finite_coverage' depends on axioms: [propext, Quot.sound]
+PASS 290 OddSubdivisionPaths
+'LongCyclePartite.TwinTransfer.OddSubdivision.old_mid' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.TwinTransfer.OddSubdivision.mid_mid' depends on axioms: [propext, Quot.sound]
+PASS 291 FlowerQLocal
+'LongCyclePartite.FlowerBase.finite_q_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 292 OddSubdivisionHost
+'LongCyclePartite.TwinTransfer.OddSubdivision.embed_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.OddSubdivision.support_elsewhere' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.TwinTransfer.OddSubdivision.edges_complete' depends on axioms: [propext, Quot.sound]
+PASS 293 FlowerQShapes
+'LongCyclePartite.FlowerBase.normalized_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 294 ResidueGapCycle
+'LongCyclePartite.TwinTransfer.ResidueGap.gap_old_cycle_project' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.gap_core_no_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 295 FlowerGlobalMarks
+'LongCyclePartite.FlowerBase.unturn_local_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.global_points_incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 296 FlowerPQGlobal
+'LongCyclePartite.FlowerBase.flower_p_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.flower_q_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 297 LowerResidueTwoBudget
+'LongCyclePartite.ResidueTwo.slot_bound' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.ResidueTwo.slot_nonzero_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.ResidueTwo.slot_account' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.ResidueTwo.tight_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.ResidueTwo.separate_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.ResidueTwo.residual_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 298 FlowerPQPaths
+'LongCyclePartite.FlowerBase.flower_two_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.flower_old_edge_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.flower_old_edge_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 299 FlowerCycleParity
+'LongCyclePartite.FlowerBase.odd_two_regular_cut_sizes' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerBase.parity3_switched' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerBase.parity3_close_fixed_missing' depends on axioms: [propext, Quot.sound]
+PASS 300 LowerResidueTwoActual
+'LongCyclePartite.LowerPath.residue_two_charge_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.path_budget_both_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.actual_residue_two_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.actual_old_old_witness_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 301 FlowerCycleEdges
+'LongCyclePartite.FlowerBase.CycleCut.edges_oriented' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerBase.CycleCut.cycle_edge_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 302 FlowerCycleRoster
+'LongCyclePartite.FlowerBase.CycleCut.degree_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.CycleCut.no_closed_hamilton_coloring' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 303 LowerResidueTwoAllocation
+'LongCyclePartite.ResidueTwo.allocate_eligible' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.ResidueTwo.allocate_low_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 304 LowerResidueTwoGraphAllocation
+'LongCyclePartite.LowerPath.countCharges_le_one_of_unique' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.residue_allocate_from_serial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 305 FlowerCycleGeometry
+'LongCyclePartite.FlowerBase.CycleCut.tip_neighbors' depends on axioms: [propext, Quot.sound]
+PASS 306 FlowerCycleFlux
+'LongCyclePartite.FlowerBase.CycleCut.selection_of_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.CycleCut.all_two_wires' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 307 LowerResidueTwoCorridor
+'LongCyclePartite.LowerPath.thread_inner_closed' depends on axioms: [propext]
+'LongCyclePartite.LowerPath.thread_inner_chain' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.whole_mark_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.corridor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.corridor_sealed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.double_direct_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.two_hop_corridor_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.three_hop_corridor_color' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 308 FlowerCycleFrames
+'LongCyclePartite.FlowerBase.CycleCut.Frame.close' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.FlowerBase.CycleCut.spoke_paints' depends on axioms: [propext, Quot.sound]
+PASS 309 LowerResidueTwoSerial
+'LongCyclePartite.LowerPath.Skeleton.residue_serial_bundle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.residue_allocate_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 310 FlowerCycleAdvance
+'LongCyclePartite.FlowerBase.CycleCut.frame_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.CycleCut.next_frame_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 311 LowerResidueTwoCross
+'LongCyclePartite.LowerPath.Skeleton.actual_double_old_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.sum_two_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.sum_forced_plus_hit' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.cross_color_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.exists_cubic_old_of_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.cross_direct_simple_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.cross_complete_if_budget_strict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.excess_sum_by_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 312 FlowerCyclePaint
+'LongCyclePartite.FlowerBase.CycleCut.raw_flower_non_hamilton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 313 FlowerEvenExact
+'LongCyclePartite.FlowerBase.flower_old_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.flower_non_hamilton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.flower_all_path_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.flower_even_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 314 FlowerEvenV2
+'LongCyclePartite.FlowerBase.flower_even_v2_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.FlowerBase.flower40_v2_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 315 LowerResidueTwoDefectTwo
+'LongCyclePartite.LowerPath.Skeleton.no_defect_two_with_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 316 OddSubdivisionTransfer
+'LongCyclePartite.TwinTransfer.OddSubdivision.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.OddSubdivision.flower_odd_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 317 LowerResidueTwoDefectOne
+'LongCyclePartite.LowerPath.Skeleton.no_defect_one_three_long' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.route_label_step' depends on axioms: [propext]
+'LongCyclePartite.LowerPath.labels_cover_at_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.path_uses_incident_double' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.path_double_occurrence_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 318 ResidueGapPaths
+'LongCyclePartite.TwinTransfer.ResidueGap.clean_old_far' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.clean_base_mids' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.clean_special_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.clean_special_twin' depends on axioms: [propext, Quot.sound]
+PASS 319 LowerResidueTwoReduce
+'LongCyclePartite.LowerPath.Skeleton.residue_two_tight_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 320 ResidueGapRelays
+'LongCyclePartite.TwinTransfer.ResidueGap.all_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.relays_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 321 LowerResidueTwoWeighted
+'LongCyclePartite.LowerPath.weighted_route_balance' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.LowerPath.degree_two_guest_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 322 ResidueGapSupports
+'LongCyclePartite.TwinTransfer.ResidueGap.all_leaf_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.all_support_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 323 LowerResidueTwoProjection
+'LongCyclePartite.LowerPath.high_projection' depends on axioms: [propext]
+'LongCyclePartite.LowerPath.two_direct_steps_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.actual_project_old_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 324 LowerResidueTwoTrace
+'LongCyclePartite.LowerPath.projected_forget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.projected_unique_arm_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.cross_old_arm_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.internal_path_two_of_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.forced_three_vertex_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 325 LowerResidueTwoCubicMixed
+'LongCyclePartite.LowerPath.Skeleton.residue_zero_cubic_mixed_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 326 LowerResidueTwoTightMixed
+'LongCyclePartite.LowerPath.residue_tight_mixed_has_noncubic_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 327 LowerResidueTwoTightColors
+'LongCyclePartite.LowerPath.via_of_low_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.tight_midpoint_exhausts_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.no_mixed_via_same_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 328 LowerResidueTwoDoubleMixed
+'LongCyclePartite.LowerPath.block_neighbors_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.pair_of_low_ends' does not depend on any axioms
+'LongCyclePartite.LowerPath.tight_two_mixed_ports_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 329 LowerResidueTwoUniqueMixed
+'LongCyclePartite.LowerPath.low_cap_of_direct_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.nonspecial_via_same_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.tight_has_projected_hamilton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.tight_unique_mixed_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 330 LowerResidueTwoDefectOneMixed
+'LongCyclePartite.LowerPath.cubic_parallel_mixed_mid_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.residue_defect_one_no_mixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 331 LowerResidueTwoMono
+'LongCyclePartite.LowerPath.tight_no_mixed_old_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.old_mono_gives_alternates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.two_color_exact_rank_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 332 LowerResidueTwoPure
+'LongCyclePartite.LowerPath.residue_cubic_same_parity_neighbors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.residue_pure_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.residue_zero_defect_one_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 333 LowerResidueTwoFinalTwo
+'LongCyclePartite.LowerPath.Skeleton.residue_two_final_two_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 334 LowerResidueTwoCubicSplit
+'LongCyclePartite.LowerPath.zero_change_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.one_change_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.no_mixed_old_two_chain_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.residue_cubic_old_two_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 335 LowerResidueTwoCubicParity
+'LongCyclePartite.LowerPath.residue_owner_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.residue_owner_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.residue_cubic_block_bipartite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.residue_cubic_split_mids_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 336 LowerResidueTwoCubicEnd
+'LongCyclePartite.LowerPath.Skeleton.residue_zero_cubic_split_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 337 LowerResidueTwoOnlyLong
+'LongCyclePartite.LowerPath.Skeleton.residue_two_only_single_long' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 338 LowerResidueTwoSingleLong
+'LongCyclePartite.LowerPath.Skeleton.single_long_endpoint_degrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.actual_route_weight_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.no_picked_direct_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.single_long_old_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 339 LowerResidueTwoBipartiteEnd
+'LongCyclePartite.LowerPath.residue_bipartite_no_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 340 LowerResidueTwoSingleLongPort
+'LongCyclePartite.LowerPath.Skeleton.single_long_cubic_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.cubic_direct_exit_forces_cross_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 341 LowerResidueTwoSingleLongEnd
+'LongCyclePartite.LowerPath.unique_low_low_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.single_long_interior_opposite_colors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.residue_singleton_old_finishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 342 LowerResidueTwoSingleLongDirect
+'LongCyclePartite.LowerPath.Skeleton.defect_one_four_degree_others_cubic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.old_roster_mono_of_cross_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.single_long_cubic_direct_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 343 LowerResidueTwoSingleLongVia
+'LongCyclePartite.LowerPath.Skeleton.single_long_two_chain_exit_forces_direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.Skeleton.single_long_fourth_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 344 LowerResidueTwoFourthShort
+'LongCyclePartite.LowerPath.Skeleton.single_long_fourth_forces_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 345 LowerResidueTwoOneLowEnd
+'LongCyclePartite.LowerPath.Skeleton.single_long_quartic_singleton_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.one_low_exit_forces_cross_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 346 LowerResidueTwoMain
+'LongCyclePartite.LowerPath.Skeleton.residue_one_long_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LongCyclePartite.LowerPath.residue_two_excess_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.residue_two_excess_edgeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.LowerPath.strict_even_quarter_edgeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 347 ResidueCutCore
+'LongCyclePartite.ResidueThreeCut.switch_count_mod' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.ResidueThreeCut.one_switch_split' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.ResidueThreeCut.restricted_switch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 348 ResidueGapTransfer
+'LongCyclePartite.TwinTransfer.ResidueGap.gap_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.gap_exact_even_from_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 349 ResidueCutNoLong
+'LongCyclePartite.ResidueThreeCut.cut_three_forbids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.ResidueThreeCut.model_cut_forbids' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 350 ResidueFixedChecks
+'LongCyclePartite.TwinTransfer.ResidueGap.pCheck_sound' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.qCheck_sound' depends on axioms: [propext, Quot.sound]
+PASS 351 ResidueFixedBase
+'LongCyclePartite.TwinTransfer.ResidueGap.baseOfTable' depends on axioms: [propext, Quot.sound]
+PASS 352 ResidueCutCaps
+'LongCyclePartite.ResidueThreeCut.side_bound_from_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.ResidueThreeCut.no_full_side_from_parent' depends on axioms: [propext, Quot.sound]
+PASS 353 ResidueIndexedBase
+'LongCyclePartite.TwinTransfer.ResidueGap.baseOfRows' depends on axioms: [propext, Quot.sound]
+PASS 354 ResidueFixed18
+'LongCyclePartite.TwinTransfer.ResidueGap.Fixed18.base' depends on axioms: [propext, Quot.sound]
+PASS 355 ResidueIndexedWords
+'LongCyclePartite.TwinTransfer.ResidueGap.pIndexed_sound' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.qIndexed_sound' depends on axioms: [propext, Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.fromGoals' depends on axioms: [propext, Quot.sound]
+PASS 356 ResidueFixed28
+'LongCyclePartite.TwinTransfer.ResidueGap.Fixed28.base' depends on axioms: [propext, Quot.sound]
+PASS 357 ResidueConcrete18
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete18.base' depends on axioms: [propext, Quot.sound]
+PASS 358 ResidueCut18
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete18.base_forbids' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 359 ResidueNames18
+PASS 360 ResidueConcrete28
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete28.base' depends on axioms: [propext, Quot.sound]
+PASS 361 ResidueWords18P000
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete18.negativeP' depends on axioms: [propext, Quot.sound]
+PASS 362 ResidueWords18P001
+PASS 363 ResidueWords18P002
+PASS 364 ResidueWords18P003
+PASS 365 ResidueWords18P004
+PASS 366 ResidueWords18P005
+PASS 367 ResidueWords18P006
+PASS 368 ResidueWords18P007
+PASS 369 ResidueCover18P00
+PASS 370 ResidueWords18P008
+PASS 371 ResidueWords18P009
+PASS 372 ResidueWords18P010
+PASS 373 ResidueWords18P011
+PASS 374 ResidueWords18P012
+PASS 375 ResidueWords18P013
+PASS 376 ResidueCover18P01
+PASS 377 ResidueWords18P014
+PASS 378 ResidueWords18P015
+PASS 379 ResidueWords18P016
+PASS 380 ResidueWords18P017
+PASS 381 ResidueWords18P018
+PASS 382 ResidueWords18P019
+PASS 383 ResidueCover18P02
+PASS 384 ResidueWords18P020
+PASS 385 ResidueWords18P021
+PASS 386 ResidueWords18P022
+PASS 387 ResidueWords18P023
+PASS 388 ResidueWords18P024
+PASS 389 ResidueWords18P025
+PASS 390 ResidueCover18P03
+PASS 391 ResidueWords18P026
+PASS 392 ResidueWords18P027
+PASS 393 ResidueWords18P028
+PASS 394 ResidueWords18P029
+PASS 395 ResidueWords18P030
+PASS 396 ResidueCover18P04
+PASS 397 ResidueWords18P031
+PASS 398 ResidueWords18P032
+PASS 399 ResidueWords18P033
+PASS 400 ResidueWords18P034
+PASS 401 ResidueWords18P035
+PASS 402 ResidueWords18P036
+PASS 403 ResidueCover18P05
+PASS 404 ResidueWords18P037
+PASS 405 ResidueWords18P038
+PASS 406 ResidueWords18P039
+PASS 407 ResidueWords18P040
+PASS 408 ResidueWords18P041
+PASS 409 ResidueCover18P06
+PASS 410 ResidueWords18P042
+PASS 411 ResidueWords18P043
+PASS 412 ResidueWords18P044
+PASS 413 ResidueWords18P045
+PASS 414 ResidueCover18P07
+PASS 415 ResidueWords18P046
+PASS 416 ResidueWords18P047
+PASS 417 ResidueWords18P048
+PASS 418 ResidueWords18P049
+PASS 419 ResidueWords18P050
+PASS 420 ResidueCover18P08
+PASS 421 ResidueWords18P051
+PASS 422 ResidueWords18P052
+PASS 423 ResidueWords18P053
+PASS 424 ResidueWords18P054
+PASS 425 ResidueCover18P09
+PASS 426 ResidueWords18P055
+PASS 427 ResidueWords18P056
+PASS 428 ResidueWords18P057
+PASS 429 ResidueCover18P10
+PASS 430 ResidueWords18P058
+PASS 431 ResidueWords18P059
+PASS 432 ResidueWords18P060
+PASS 433 ResidueWords18P061
+PASS 434 ResidueWords18P062
+PASS 435 ResidueCover18P11
+PASS 436 ResidueWords18P063
+PASS 437 ResidueWords18P064
+PASS 438 ResidueWords18P065
+PASS 439 ResidueCover18P12
+PASS 440 ResidueWords18P066
+PASS 441 ResidueWords18P067
+PASS 442 ResidueWords18P068
+PASS 443 ResidueWords18P069
+PASS 444 ResidueCover18P13
+PASS 445 ResidueWords18P070
+PASS 446 ResidueWords18P071
+PASS 447 ResidueCover18P14
+PASS 448 ResidueWords18P072
+PASS 449 ResidueWords18P073
+PASS 450 ResidueWords18P074
+PASS 451 ResidueCover18P15
+PASS 452 ResidueWords18P075
+PASS 453 ResidueWords18P076
+PASS 454 ResidueCover18P16
+PASS 455 ResidueWords18P077
+PASS 456 ResidueWords18P078
+PASS 457 ResidueWords18P079
+PASS 458 ResidueCover18P17
+PASS 459 ResidueWords18P080
+PASS 460 ResidueCover18P18
+PASS 461 ResidueWords18P081
+PASS 462 ResidueWords18P083
+PASS 463 ResidueWords18P082
+PASS 464 ResidueCover18P19
+PASS 465 ResidueWords18P084
+PASS 466 ResidueCover18P20
+PASS 467 ResidueWords18P085
+PASS 468 ResidueWords18P086
+PASS 469 ResidueCover18P21
+PASS 470 ResidueCover18P22
+PASS 471 ResidueCover18P23
+PASS 472 ResidueWords18P087
+PASS 473 ResidueCover18P24
+PASS 474 ResidueWords18Q000
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete18.negativeQ' depends on axioms: [propext, Quot.sound]
+PASS 475 ResidueCover18P25
+PASS 476 ResidueWords18Q001
+PASS 477 ResidueCover18P
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete18.allP' depends on axioms: [propext, Quot.sound]
+PASS 478 ResidueWords18Q002
+PASS 479 ResidueWords18Q003
+PASS 480 ResidueWords18Q004
+PASS 481 ResidueWords18Q005
+PASS 482 ResidueWords18Q006
+PASS 483 ResidueWords18Q007
+PASS 484 ResidueCover18Q00
+PASS 485 ResidueWords18Q008
+PASS 486 ResidueWords18Q009
+PASS 487 ResidueWords18Q010
+PASS 488 ResidueWords18Q011
+PASS 489 ResidueWords18Q012
+PASS 490 ResidueWords18Q013
+PASS 491 ResidueWords18Q014
+PASS 492 ResidueCover18Q01
+PASS 493 ResidueWords18Q015
+PASS 494 ResidueWords18Q016
+PASS 495 ResidueWords18Q017
+PASS 496 ResidueWords18Q018
+PASS 497 ResidueWords18Q019
+PASS 498 ResidueWords18Q020
+PASS 499 ResidueWords18Q021
+PASS 500 ResidueCover18Q02
+PASS 501 ResidueWords18Q022
+PASS 502 ResidueWords18Q023
+PASS 503 ResidueWords18Q024
+PASS 504 ResidueWords18Q025
+PASS 505 ResidueWords18Q026
+PASS 506 ResidueWords18Q027
+PASS 507 ResidueCover18Q03
+PASS 508 ResidueWords18Q028
+PASS 509 ResidueWords18Q029
+PASS 510 ResidueWords18Q030
+PASS 511 ResidueWords18Q031
+PASS 512 ResidueWords18Q032
+PASS 513 ResidueWords18Q033
+PASS 514 ResidueWords18Q034
+PASS 515 ResidueCover18Q04
+PASS 516 ResidueWords18Q035
+PASS 517 ResidueWords18Q036
+PASS 518 ResidueWords18Q037
+PASS 519 ResidueWords18Q038
+PASS 520 ResidueWords18Q039
+PASS 521 ResidueWords18Q040
+PASS 522 ResidueWords18Q041
+PASS 523 ResidueWords18Q042
+PASS 524 ResidueCover18Q05
+PASS 525 ResidueWords18Q043
+PASS 526 ResidueWords18Q044
+PASS 527 ResidueWords18Q045
+PASS 528 ResidueWords18Q046
+PASS 529 ResidueWords18Q047
+PASS 530 ResidueWords18Q048
+PASS 531 ResidueWords18Q049
+PASS 532 ResidueCover18Q06
+PASS 533 ResidueWords18Q050
+PASS 534 ResidueWords18Q051
+PASS 535 ResidueWords18Q052
+PASS 536 ResidueWords18Q053
+PASS 537 ResidueWords18Q054
+PASS 538 ResidueCover18Q07
+PASS 539 ResidueWords18Q055
+PASS 540 ResidueWords18Q056
+PASS 541 ResidueWords18Q057
+PASS 542 ResidueWords18Q058
+PASS 543 ResidueWords18Q059
+PASS 544 ResidueWords18Q060
+PASS 545 ResidueWords18Q061
+PASS 546 ResidueCover18Q08
+PASS 547 ResidueWords18Q062
+PASS 548 ResidueWords18Q063
+PASS 549 ResidueWords18Q064
+PASS 550 ResidueWords18Q065
+PASS 551 ResidueWords18Q066
+PASS 552 ResidueWords18Q067
+PASS 553 ResidueWords18Q068
+PASS 554 ResidueWords18Q069
+PASS 555 ResidueCover18Q09
+PASS 556 ResidueWords18Q070
+PASS 557 ResidueWords18Q071
+PASS 558 ResidueWords18Q072
+PASS 559 ResidueWords18Q073
+PASS 560 ResidueWords18Q074
+PASS 561 ResidueWords18Q075
+PASS 562 ResidueWords18Q076
+PASS 563 ResidueCover18Q10
+PASS 564 ResidueWords18Q077
+PASS 565 ResidueWords18Q078
+PASS 566 ResidueWords18Q079
+PASS 567 ResidueWords18Q080
+PASS 568 ResidueWords18Q081
+PASS 569 ResidueCover18Q11
+PASS 570 ResidueWords18Q082
+PASS 571 ResidueWords18Q083
+PASS 572 ResidueWords18Q084
+PASS 573 ResidueWords18Q085
+PASS 574 ResidueWords18Q086
+PASS 575 ResidueWords18Q087
+PASS 576 ResidueWords18Q088
+PASS 577 ResidueCover18Q12
+PASS 578 ResidueWords18Q089
+PASS 579 ResidueWords18Q090
+PASS 580 ResidueWords18Q091
+PASS 581 ResidueWords18Q092
+PASS 582 ResidueWords18Q093
+PASS 583 ResidueWords18Q094
+PASS 584 ResidueWords18Q095
+PASS 585 ResidueWords18Q096
+PASS 586 ResidueCover18Q13
+PASS 587 ResidueWords18Q097
+PASS 588 ResidueWords18Q098
+PASS 589 ResidueWords18Q099
+PASS 590 ResidueWords18Q100
+PASS 591 ResidueWords18Q101
+PASS 592 ResidueWords18Q102
+PASS 593 ResidueWords18Q103
+PASS 594 ResidueCover18Q14
+PASS 595 ResidueWords18Q104
+PASS 596 ResidueWords18Q105
+PASS 597 ResidueWords18Q106
+PASS 598 ResidueWords18Q107
+PASS 599 ResidueWords18Q108
+PASS 600 ResidueCover18Q15
+PASS 601 ResidueWords18Q109
+PASS 602 ResidueWords18Q110
+PASS 603 ResidueWords18Q111
+PASS 604 ResidueWords18Q112
+PASS 605 ResidueWords18Q113
+PASS 606 ResidueWords18Q114
+PASS 607 ResidueWords18Q115
+PASS 608 ResidueCover18Q16
+PASS 609 ResidueWords18Q116
+PASS 610 ResidueWords18Q117
+PASS 611 ResidueWords18Q118
+PASS 612 ResidueWords18Q119
+PASS 613 ResidueWords18Q120
+PASS 614 ResidueWords18Q121
+PASS 615 ResidueCover18Q17
+PASS 616 ResidueCover18Q
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete18.allQ' depends on axioms: [propext, Quot.sound]
+PASS 617 ResidueExact34
+'LongCyclePartite.TwinTransfer.ResidueGap.exact_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.exact_34_v2_count' depends on axioms: [propext, Quot.sound]
+PASS 618 ResidueCut28
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete28.base_forbids' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 619 ResidueNames28
+PASS 620 ResidueWords28P001
+PASS 621 ResidueWords28P000
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete28.negativeP' depends on axioms: [propext, Quot.sound]
+PASS 622 ResidueWords28P002
+PASS 623 ResidueWords28P003
+PASS 624 ResidueWords28P004
+PASS 625 ResidueWords28P005
+PASS 626 ResidueWords28P006
+PASS 627 ResidueWords28P007
+PASS 628 ResidueWords28P008
+PASS 629 ResidueWords28P009
+PASS 630 ResidueWords28P010
+PASS 631 ResidueWords28P011
+PASS 632 ResidueWords28P012
+PASS 633 ResidueWords28P013
+PASS 634 ResidueCover28P00
+PASS 635 ResidueWords28P014
+PASS 636 ResidueWords28P015
+PASS 637 ResidueWords28P016
+PASS 638 ResidueWords28P017
+PASS 639 ResidueWords28P018
+PASS 640 ResidueWords28P019
+PASS 641 ResidueWords28P020
+PASS 642 ResidueWords28P021
+PASS 643 ResidueWords28P022
+PASS 644 ResidueWords28P023
+PASS 645 ResidueCover28P01
+PASS 646 ResidueWords28P024
+PASS 647 ResidueWords28P025
+PASS 648 ResidueWords28P026
+PASS 649 ResidueWords28P027
+PASS 650 ResidueWords28P028
+PASS 651 ResidueWords28P029
+PASS 652 ResidueWords28P030
+PASS 653 ResidueWords28P031
+PASS 654 ResidueCover28P02
+PASS 655 ResidueWords28P032
+PASS 656 ResidueWords28P033
+PASS 657 ResidueWords28P034
+PASS 658 ResidueWords28P035
+PASS 659 ResidueWords28P036
+PASS 660 ResidueWords28P037
+PASS 661 ResidueWords28P038
+PASS 662 ResidueWords28P039
+PASS 663 ResidueWords28P040
+PASS 664 ResidueWords28P041
+PASS 665 ResidueCover28P03
+PASS 666 ResidueWords28P042
+PASS 667 ResidueWords28P043
+PASS 668 ResidueWords28P044
+PASS 669 ResidueWords28P045
+PASS 670 ResidueWords28P046
+PASS 671 ResidueWords28P047
+PASS 672 ResidueWords28P048
+PASS 673 ResidueWords28P049
+PASS 674 ResidueWords28P050
+PASS 675 ResidueCover28P04
+PASS 676 ResidueWords28P051
+PASS 677 ResidueWords28P052
+PASS 678 ResidueWords28P053
+PASS 679 ResidueWords28P054
+PASS 680 ResidueWords28P055
+PASS 681 ResidueWords28P056
+PASS 682 ResidueWords28P057
+PASS 683 ResidueWords28P058
+PASS 684 ResidueWords28P059
+PASS 685 ResidueCover28P05
+PASS 686 ResidueWords28P060
+PASS 687 ResidueWords28P061
+PASS 688 ResidueWords28P062
+PASS 689 ResidueWords28P063
+PASS 690 ResidueWords28P064
+PASS 691 ResidueWords28P065
+PASS 692 ResidueWords28P066
+PASS 693 ResidueWords28P067
+PASS 694 ResidueWords28P068
+PASS 695 ResidueCover28P06
+PASS 696 ResidueWords28P069
+PASS 697 ResidueWords28P070
+PASS 698 ResidueWords28P071
+PASS 699 ResidueWords28P072
+PASS 700 ResidueWords28P073
+PASS 701 ResidueWords28P074
+PASS 702 ResidueWords28P075
+PASS 703 ResidueCover28P07
+PASS 704 ResidueWords28P076
+PASS 705 ResidueWords28P077
+PASS 706 ResidueWords28P078
+PASS 707 ResidueWords28P079
+PASS 708 ResidueWords28P080
+PASS 709 ResidueWords28P081
+PASS 710 ResidueWords28P082
+PASS 711 ResidueWords28P083
+PASS 712 ResidueWords28P084
+PASS 713 ResidueWords28P085
+PASS 714 ResidueCover28P08
+PASS 715 ResidueWords28P086
+PASS 716 ResidueWords28P087
+PASS 717 ResidueWords28P088
+PASS 718 ResidueWords28P089
+PASS 719 ResidueWords28P090
+PASS 720 ResidueWords28P091
+PASS 721 ResidueWords28P092
+PASS 722 ResidueCover28P09
+PASS 723 ResidueWords28P093
+PASS 724 ResidueWords28P094
+PASS 725 ResidueWords28P095
+PASS 726 ResidueWords28P096
+PASS 727 ResidueWords28P097
+PASS 728 ResidueWords28P098
+PASS 729 ResidueWords28P099
+PASS 730 ResidueWords28P100
+PASS 731 ResidueCover28P10
+PASS 732 ResidueWords28P101
+PASS 733 ResidueWords28P102
+PASS 734 ResidueWords28P103
+PASS 735 ResidueWords28P104
+PASS 736 ResidueWords28P105
+PASS 737 ResidueWords28P106
+PASS 738 ResidueWords28P107
+PASS 739 ResidueCover28P11
+PASS 740 ResidueWords28P108
+PASS 741 ResidueWords28P109
+PASS 742 ResidueWords28P110
+PASS 743 ResidueWords28P111
+PASS 744 ResidueWords28P112
+PASS 745 ResidueWords28P113
+PASS 746 ResidueWords28P114
+PASS 747 ResidueCover28P12
+PASS 748 ResidueWords28P115
+PASS 749 ResidueWords28P116
+PASS 750 ResidueWords28P117
+PASS 751 ResidueWords28P118
+PASS 752 ResidueWords28P119
+PASS 753 ResidueWords28P120
+PASS 754 ResidueWords28P121
+PASS 755 ResidueCover28P13
+PASS 756 ResidueWords28P122
+PASS 757 ResidueWords28P123
+PASS 758 ResidueWords28P124
+PASS 759 ResidueWords28P125
+PASS 760 ResidueWords28P126
+PASS 761 ResidueWords28P127
+PASS 762 ResidueWords28P128
+PASS 763 ResidueCover28P14
+PASS 764 ResidueWords28P129
+PASS 765 ResidueWords28P130
+PASS 766 ResidueWords28P131
+PASS 767 ResidueWords28P132
+PASS 768 ResidueWords28P133
+PASS 769 ResidueWords28P134
+PASS 770 ResidueCover28P15
+PASS 771 ResidueWords28P135
+PASS 772 ResidueWords28P136
+PASS 773 ResidueWords28P137
+PASS 774 ResidueWords28P138
+PASS 775 ResidueWords28P139
+PASS 776 ResidueWords28P140
+PASS 777 ResidueWords28P141
+PASS 778 ResidueCover28P16
+PASS 779 ResidueWords28P142
+PASS 780 ResidueWords28P143
+PASS 781 ResidueWords28P144
+PASS 782 ResidueWords28P145
+PASS 783 ResidueWords28P146
+PASS 784 ResidueWords28P147
+PASS 785 ResidueCover28P17
+PASS 786 ResidueWords28P148
+PASS 787 ResidueWords28P149
+PASS 788 ResidueWords28P150
+PASS 789 ResidueWords28P151
+PASS 790 ResidueWords28P152
+PASS 791 ResidueCover28P18
+PASS 792 ResidueWords28P153
+PASS 793 ResidueWords28P154
+PASS 794 ResidueWords28P155
+PASS 795 ResidueWords28P156
+PASS 796 ResidueWords28P157
+PASS 797 ResidueWords28P158
+PASS 798 ResidueCover28P19
+PASS 799 ResidueWords28P159
+PASS 800 ResidueWords28P160
+PASS 801 ResidueWords28P161
+PASS 802 ResidueWords28P162
+PASS 803 ResidueCover28P20
+PASS 804 ResidueWords28P163
+PASS 805 ResidueWords28P164
+PASS 806 ResidueWords28P165
+PASS 807 ResidueWords28P166
+PASS 808 ResidueWords28P167
+PASS 809 ResidueCover28P21
+PASS 810 ResidueWords28P168
+PASS 811 ResidueWords28P169
+PASS 812 ResidueWords28P170
+PASS 813 ResidueWords28P171
+PASS 814 ResidueWords28P172
+PASS 815 ResidueCover28P22
+PASS 816 ResidueWords28P173
+PASS 817 ResidueWords28P174
+PASS 818 ResidueWords28P175
+PASS 819 ResidueWords28P176
+PASS 820 ResidueWords28P177
+PASS 821 ResidueCover28P23
+PASS 822 ResidueWords28P178
+PASS 823 ResidueWords28P179
+PASS 824 ResidueWords28P180
+PASS 825 ResidueWords28P181
+PASS 826 ResidueWords28P182
+PASS 827 ResidueCover28P24
+PASS 828 ResidueWords28P183
+PASS 829 ResidueWords28P184
+PASS 830 ResidueWords28P185
+PASS 831 ResidueWords28P186
+PASS 832 ResidueCover28P25
+PASS 833 ResidueWords28P187
+PASS 834 ResidueWords28P188
+PASS 835 ResidueWords28P189
+PASS 836 ResidueCover28P26
+PASS 837 ResidueWords28P190
+PASS 838 ResidueWords28P191
+PASS 839 ResidueWords28P192
+PASS 840 ResidueWords28P193
+PASS 841 ResidueCover28P27
+PASS 842 ResidueWords28P194
+PASS 843 ResidueWords28P195
+PASS 844 ResidueCover28P28
+PASS 845 ResidueWords28P196
+PASS 846 ResidueWords28P197
+PASS 847 ResidueWords28P198
+PASS 848 ResidueCover28P29
+PASS 849 ResidueWords28P199
+PASS 850 ResidueWords28P200
+PASS 851 ResidueWords28P201
+PASS 852 ResidueCover28P30
+PASS 853 ResidueWords28P202
+PASS 854 ResidueWords28P203
+PASS 855 ResidueWords28P204
+PASS 856 ResidueCover28P31
+PASS 857 ResidueWords28P205
+PASS 858 ResidueWords28P206
+PASS 859 ResidueCover28P32
+PASS 860 ResidueWords28P207
+PASS 861 ResidueWords28P208
+PASS 862 ResidueWords28P209
+PASS 863 ResidueCover28P33
+PASS 864 ResidueCover28P34
+PASS 865 ResidueWords28P210
+PASS 866 ResidueWords28P211
+PASS 867 ResidueCover28P35
+PASS 868 ResidueWords28P212
+PASS 869 ResidueCover28P36
+PASS 870 ResidueWords28P213
+PASS 871 ResidueCover28P37
+PASS 872 ResidueWords28P214
+PASS 873 ResidueWords28P215
+PASS 874 ResidueCover28P38
+PASS 875 ResidueCover28P39
+PASS 876 ResidueCover28P40
+PASS 877 ResidueWords28Q000
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete28.negativeQ' depends on axioms: [propext, Quot.sound]
+PASS 878 ResidueCover28P
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete28.allP' depends on axioms: [propext, Quot.sound]
+PASS 879 ResidueWords28Q001
+PASS 880 ResidueWords28Q002
+PASS 881 ResidueWords28Q003
+PASS 882 ResidueWords28Q004
+PASS 883 ResidueWords28Q005
+PASS 884 ResidueWords28Q006
+PASS 885 ResidueWords28Q007
+PASS 886 ResidueWords28Q008
+PASS 887 ResidueWords28Q009
+PASS 888 ResidueWords28Q010
+PASS 889 ResidueWords28Q011
+PASS 890 ResidueWords28Q012
+PASS 891 ResidueWords28Q013
+PASS 892 ResidueCover28Q00
+PASS 893 ResidueWords28Q014
+PASS 894 ResidueWords28Q015
+PASS 895 ResidueWords28Q016
+PASS 896 ResidueWords28Q017
+PASS 897 ResidueWords28Q018
+PASS 898 ResidueWords28Q019
+PASS 899 ResidueWords28Q020
+PASS 900 ResidueWords28Q021
+PASS 901 ResidueWords28Q022
+PASS 902 ResidueWords28Q023
+PASS 903 ResidueCover28Q01
+PASS 904 ResidueWords28Q024
+PASS 905 ResidueWords28Q025
+PASS 906 ResidueWords28Q026
+PASS 907 ResidueWords28Q027
+PASS 908 ResidueWords28Q028
+PASS 909 ResidueWords28Q029
+PASS 910 ResidueWords28Q030
+PASS 911 ResidueWords28Q031
+PASS 912 ResidueWords28Q032
+PASS 913 ResidueWords28Q033
+PASS 914 ResidueWords28Q034
+PASS 915 ResidueCover28Q02
+PASS 916 ResidueWords28Q035
+PASS 917 ResidueWords28Q036
+PASS 918 ResidueWords28Q037
+PASS 919 ResidueWords28Q038
+PASS 920 ResidueWords28Q039
+PASS 921 ResidueWords28Q040
+PASS 922 ResidueWords28Q041
+PASS 923 ResidueWords28Q042
+PASS 924 ResidueWords28Q043
+PASS 925 ResidueWords28Q044
+PASS 926 ResidueCover28Q03
+PASS 927 ResidueWords28Q045
+PASS 928 ResidueWords28Q046
+PASS 929 ResidueWords28Q047
+PASS 930 ResidueWords28Q048
+PASS 931 ResidueWords28Q049
+PASS 932 ResidueWords28Q050
+PASS 933 ResidueWords28Q051
+PASS 934 ResidueWords28Q052
+PASS 935 ResidueWords28Q053
+PASS 936 ResidueWords28Q054
+PASS 937 ResidueWords28Q055
+PASS 938 ResidueCover28Q04
+PASS 939 ResidueWords28Q056
+PASS 940 ResidueWords28Q057
+PASS 941 ResidueWords28Q058
+PASS 942 ResidueWords28Q059
+PASS 943 ResidueWords28Q060
+PASS 944 ResidueWords28Q061
+PASS 945 ResidueWords28Q062
+PASS 946 ResidueWords28Q063
+PASS 947 ResidueWords28Q064
+PASS 948 ResidueWords28Q065
+PASS 949 ResidueCover28Q05
+PASS 950 ResidueWords28Q066
+PASS 951 ResidueWords28Q067
+PASS 952 ResidueWords28Q068
+PASS 953 ResidueWords28Q069
+PASS 954 ResidueWords28Q070
+PASS 955 ResidueWords28Q071
+PASS 956 ResidueWords28Q072
+PASS 957 ResidueWords28Q073
+PASS 958 ResidueWords28Q074
+PASS 959 ResidueWords28Q075
+PASS 960 ResidueWords28Q076
+PASS 961 ResidueCover28Q06
+PASS 962 ResidueWords28Q077
+PASS 963 ResidueWords28Q078
+PASS 964 ResidueWords28Q079
+PASS 965 ResidueWords28Q080
+PASS 966 ResidueWords28Q081
+PASS 967 ResidueWords28Q082
+PASS 968 ResidueWords28Q083
+PASS 969 ResidueWords28Q084
+PASS 970 ResidueWords28Q085
+PASS 971 ResidueWords28Q086
+PASS 972 ResidueCover28Q07
+PASS 973 ResidueWords28Q087
+PASS 974 ResidueWords28Q088
+PASS 975 ResidueWords28Q089
+PASS 976 ResidueWords28Q090
+PASS 977 ResidueWords28Q091
+PASS 978 ResidueWords28Q092
+PASS 979 ResidueWords28Q093
+PASS 980 ResidueWords28Q094
+PASS 981 ResidueWords28Q095
+PASS 982 ResidueWords28Q096
+PASS 983 ResidueWords28Q097
+PASS 984 ResidueCover28Q08
+PASS 985 ResidueWords28Q098
+PASS 986 ResidueWords28Q099
+PASS 987 ResidueWords28Q100
+PASS 988 ResidueWords28Q101
+PASS 989 ResidueWords28Q102
+PASS 990 ResidueWords28Q103
+PASS 991 ResidueWords28Q104
+PASS 992 ResidueWords28Q105
+PASS 993 ResidueWords28Q106
+PASS 994 ResidueWords28Q107
+PASS 995 ResidueCover28Q09
+PASS 996 ResidueWords28Q108
+PASS 997 ResidueWords28Q109
+PASS 998 ResidueWords28Q110
+PASS 999 ResidueWords28Q111
+PASS 1000 ResidueWords28Q112
+PASS 1001 ResidueWords28Q113
+PASS 1002 ResidueWords28Q114
+PASS 1003 ResidueWords28Q115
+PASS 1004 ResidueWords28Q116
+PASS 1005 ResidueWords28Q117
+PASS 1006 ResidueWords28Q118
+PASS 1007 ResidueCover28Q10
+PASS 1008 ResidueWords28Q119
+PASS 1009 ResidueWords28Q120
+PASS 1010 ResidueWords28Q121
+PASS 1011 ResidueWords28Q122
+PASS 1012 ResidueWords28Q123
+PASS 1013 ResidueWords28Q124
+PASS 1014 ResidueWords28Q125
+PASS 1015 ResidueWords28Q126
+PASS 1016 ResidueWords28Q127
+PASS 1017 ResidueWords28Q128
+PASS 1018 ResidueCover28Q11
+PASS 1019 ResidueWords28Q129
+PASS 1020 ResidueWords28Q130
+PASS 1021 ResidueWords28Q131
+PASS 1022 ResidueWords28Q132
+PASS 1023 ResidueWords28Q133
+PASS 1024 ResidueWords28Q134
+PASS 1025 ResidueWords28Q135
+PASS 1026 ResidueWords28Q136
+PASS 1027 ResidueWords28Q137
+PASS 1028 ResidueWords28Q138
+PASS 1029 ResidueWords28Q139
+PASS 1030 ResidueCover28Q12
+PASS 1031 ResidueWords28Q140
+PASS 1032 ResidueWords28Q141
+PASS 1033 ResidueWords28Q142
+PASS 1034 ResidueWords28Q143
+PASS 1035 ResidueWords28Q144
+PASS 1036 ResidueWords28Q145
+PASS 1037 ResidueWords28Q146
+PASS 1038 ResidueWords28Q147
+PASS 1039 ResidueWords28Q148
+PASS 1040 ResidueWords28Q149
+PASS 1041 ResidueCover28Q13
+PASS 1042 ResidueWords28Q150
+PASS 1043 ResidueWords28Q151
+PASS 1044 ResidueWords28Q152
+PASS 1045 ResidueWords28Q153
+PASS 1046 ResidueWords28Q154
+PASS 1047 ResidueWords28Q155
+PASS 1048 ResidueWords28Q156
+PASS 1049 ResidueWords28Q157
+PASS 1050 ResidueWords28Q158
+PASS 1051 ResidueWords28Q159
+PASS 1052 ResidueWords28Q160
+PASS 1053 ResidueCover28Q14
+PASS 1054 ResidueWords28Q161
+PASS 1055 ResidueWords28Q162
+PASS 1056 ResidueWords28Q163
+PASS 1057 ResidueWords28Q164
+PASS 1058 ResidueWords28Q165
+PASS 1059 ResidueWords28Q166
+PASS 1060 ResidueWords28Q167
+PASS 1061 ResidueWords28Q168
+PASS 1062 ResidueWords28Q169
+PASS 1063 ResidueWords28Q170
+PASS 1064 ResidueCover28Q15
+PASS 1065 ResidueWords28Q171
+PASS 1066 ResidueWords28Q172
+PASS 1067 ResidueWords28Q173
+PASS 1068 ResidueWords28Q174
+PASS 1069 ResidueWords28Q175
+PASS 1070 ResidueWords28Q176
+PASS 1071 ResidueWords28Q177
+PASS 1072 ResidueWords28Q178
+PASS 1073 ResidueWords28Q179
+PASS 1074 ResidueWords28Q180
+PASS 1075 ResidueWords28Q181
+PASS 1076 ResidueCover28Q16
+PASS 1077 ResidueWords28Q182
+PASS 1078 ResidueWords28Q183
+PASS 1079 ResidueWords28Q184
+PASS 1080 ResidueWords28Q185
+PASS 1081 ResidueWords28Q186
+PASS 1082 ResidueWords28Q187
+PASS 1083 ResidueWords28Q188
+PASS 1084 ResidueWords28Q189
+PASS 1085 ResidueWords28Q190
+PASS 1086 ResidueWords28Q191
+PASS 1087 ResidueCover28Q17
+PASS 1088 ResidueWords28Q192
+PASS 1089 ResidueWords28Q193
+PASS 1090 ResidueWords28Q194
+PASS 1091 ResidueWords28Q195
+PASS 1092 ResidueWords28Q196
+PASS 1093 ResidueWords28Q197
+PASS 1094 ResidueWords28Q198
+PASS 1095 ResidueWords28Q199
+PASS 1096 ResidueWords28Q200
+PASS 1097 ResidueWords28Q201
+PASS 1098 ResidueWords28Q202
+PASS 1099 ResidueCover28Q18
+PASS 1100 ResidueWords28Q203
+PASS 1101 ResidueWords28Q204
+PASS 1102 ResidueWords28Q205
+PASS 1103 ResidueWords28Q206
+PASS 1104 ResidueWords28Q207
+PASS 1105 ResidueWords28Q208
+PASS 1106 ResidueWords28Q209
+PASS 1107 ResidueWords28Q210
+PASS 1108 ResidueWords28Q211
+PASS 1109 ResidueWords28Q212
+PASS 1110 ResidueCover28Q19
+PASS 1111 ResidueWords28Q213
+PASS 1112 ResidueWords28Q214
+PASS 1113 ResidueWords28Q215
+PASS 1114 ResidueWords28Q216
+PASS 1115 ResidueWords28Q217
+PASS 1116 ResidueWords28Q218
+PASS 1117 ResidueWords28Q219
+PASS 1118 ResidueWords28Q220
+PASS 1119 ResidueWords28Q221
+PASS 1120 ResidueWords28Q222
+PASS 1121 ResidueWords28Q223
+PASS 1122 ResidueCover28Q20
+PASS 1123 ResidueWords28Q224
+PASS 1124 ResidueWords28Q225
+PASS 1125 ResidueWords28Q226
+PASS 1126 ResidueWords28Q227
+PASS 1127 ResidueWords28Q228
+PASS 1128 ResidueWords28Q229
+PASS 1129 ResidueWords28Q230
+PASS 1130 ResidueWords28Q231
+PASS 1131 ResidueWords28Q232
+PASS 1132 ResidueWords28Q233
+PASS 1133 ResidueCover28Q21
+PASS 1134 ResidueWords28Q234
+PASS 1135 ResidueWords28Q235
+PASS 1136 ResidueWords28Q236
+PASS 1137 ResidueWords28Q237
+PASS 1138 ResidueWords28Q238
+PASS 1139 ResidueWords28Q239
+PASS 1140 ResidueWords28Q240
+PASS 1141 ResidueWords28Q241
+PASS 1142 ResidueWords28Q242
+PASS 1143 ResidueWords28Q243
+PASS 1144 ResidueWords28Q244
+PASS 1145 ResidueCover28Q22
+PASS 1146 ResidueWords28Q245
+PASS 1147 ResidueWords28Q246
+PASS 1148 ResidueWords28Q247
+PASS 1149 ResidueWords28Q248
+PASS 1150 ResidueWords28Q249
+PASS 1151 ResidueWords28Q250
+PASS 1152 ResidueWords28Q251
+PASS 1153 ResidueWords28Q252
+PASS 1154 ResidueWords28Q253
+PASS 1155 ResidueWords28Q254
+PASS 1156 ResidueCover28Q23
+PASS 1157 ResidueWords28Q255
+PASS 1158 ResidueWords28Q256
+PASS 1159 ResidueWords28Q257
+PASS 1160 ResidueWords28Q258
+PASS 1161 ResidueWords28Q259
+PASS 1162 ResidueWords28Q260
+PASS 1163 ResidueWords28Q261
+PASS 1164 ResidueWords28Q262
+PASS 1165 ResidueWords28Q263
+PASS 1166 ResidueWords28Q264
+PASS 1167 ResidueWords28Q265
+PASS 1168 ResidueCover28Q24
+PASS 1169 ResidueWords28Q266
+PASS 1170 ResidueWords28Q267
+PASS 1171 ResidueWords28Q268
+PASS 1172 ResidueWords28Q269
+PASS 1173 ResidueWords28Q270
+PASS 1174 ResidueWords28Q271
+PASS 1175 ResidueWords28Q272
+PASS 1176 ResidueWords28Q273
+PASS 1177 ResidueWords28Q274
+PASS 1178 ResidueWords28Q275
+PASS 1179 ResidueCover28Q25
+PASS 1180 ResidueWords28Q276
+PASS 1181 ResidueWords28Q277
+PASS 1182 ResidueWords28Q278
+PASS 1183 ResidueWords28Q279
+PASS 1184 ResidueWords28Q280
+PASS 1185 ResidueWords28Q281
+PASS 1186 ResidueWords28Q282
+PASS 1187 ResidueWords28Q283
+PASS 1188 ResidueWords28Q284
+PASS 1189 ResidueWords28Q285
+PASS 1190 ResidueWords28Q286
+PASS 1191 ResidueCover28Q26
+PASS 1192 ResidueWords28Q287
+PASS 1193 ResidueWords28Q288
+PASS 1194 ResidueWords28Q289
+PASS 1195 ResidueWords28Q290
+PASS 1196 ResidueWords28Q291
+PASS 1197 ResidueWords28Q292
+PASS 1198 ResidueWords28Q293
+PASS 1199 ResidueCover28Q27
+PASS 1200 ResidueCover28Q
+'LongCyclePartite.TwinTransfer.ResidueGap.Concrete28.allQ' depends on axioms: [propext, Quot.sound]
+PASS 1201 ResidueExact54
+'LongCyclePartite.TwinTransfer.ResidueGap.exact_54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.ResidueGap.exact_54_v2_count' depends on axioms: [propext, Quot.sound]
+PASS 1202 OddSubdivisionFixed
+'LongCyclePartite.TwinTransfer.OddSubdivision.exact_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LongCyclePartite.TwinTransfer.OddSubdivision.exact_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 1203 Audit
+LongCyclePartite.LowerPath.quarter_lower_edgeCount {k n ell : Nat} (G : LongCyclePartite.HostSubgraph k n)
+  (sat : LongCyclePartite.saturated G ell) (el : 16 ≤ ell) (hk : 3 ≤ k) (room : ell ≤ k * n) :
+  k * n + (ell + 3) / 4 ≤ LongCyclePartite.LowerPath.edgeCount G
+'LongCyclePartite.LowerPath.quarter_lower_edgeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+LongCyclePartite.LowerPath.strict_even_quarter_edgeCount {k n ell : Nat} (G : LongCyclePartite.HostSubgraph k n)
+  (sat : LongCyclePartite.saturated G ell) (hk : 3 ≤ k) (el : 16 ≤ ell) (room : ell ≤ k * n) (even : ∃ q, ell = 2 * q) :
+  k * n + (ell + 3) / 4 + 1 ≤ LongCyclePartite.LowerPath.edgeCount G
+'LongCyclePartite.LowerPath.strict_even_quarter_edgeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+LongCyclePartite.LowerPath.petersen_twin20_exact {n : Nat} (hn : 14 ≤ n) :
+  (∃ G, LongCyclePartite.saturated G 20 ∧ LongCyclePartite.LowerPath.edgeCount G = 3 * n + 6) ∧
+    ∀ (G : LongCyclePartite.HostSubgraph 3 n),
+      LongCyclePartite.saturated G 20 → 3 * n + 6 ≤ LongCyclePartite.LowerPath.edgeCount G
+'LongCyclePartite.LowerPath.petersen_twin20_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+LongCyclePartite.Odd19.petersen_odd19_exact {k n : Nat} (hk : 3 ≤ k) (ub : k ≤ 15) (hn : 10 ≤ n) :
+  (∃ G, LongCyclePartite.saturated G 19 ∧ LongCyclePartite.LowerPath.edgeCount G = k * n + 5) ∧
+    ∀ (G : LongCyclePartite.HostSubgraph k n),
+      LongCyclePartite.saturated G 19 → k * n + 5 ≤ LongCyclePartite.LowerPath.edgeCount G
+'LongCyclePartite.Odd19.petersen_odd19_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+LongCyclePartite.Odd19.petersen_odd19_v2_gap {k n : Nat} (hk : 3 ≤ k) (ub : k ≤ 15) (hn : 10 ≤ n) :
+  ∃ G,
+    LongCyclePartite.saturated G 19 ∧
+      LongCyclePartite.LowerPath.edgeCount G + 73 = LongCyclePartite.claimed 19 k n ∧
+        LongCyclePartite.LowerPath.edgeCount G < LongCyclePartite.claimed 19 k n
+'LongCyclePartite.Odd19.petersen_odd19_v2_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+LongCyclePartite.FlowerBase.flower_even_exact {m n : Nat} (hm : 5 ≤ m) (odd : m % 2 = 1) (hn : 6 * m - 1 ≤ n) :
+  (∃ G, LongCyclePartite.saturated G (8 * m) ∧ LongCyclePartite.LowerPath.edgeCount G = 3 * n + 2 * m + 1) ∧
+    ∀ (G : LongCyclePartite.HostSubgraph 3 n),
+      LongCyclePartite.saturated G (8 * m) → 3 * n + 2 * m + 1 ≤ LongCyclePartite.LowerPath.edgeCount G
+'LongCyclePartite.FlowerBase.flower_even_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+LongCyclePartite.FlowerBase.flower_even_v2_gap {m n : Nat} (hm : 5 ≤ m) (odd : m % 2 = 1) (hn : 6 * m - 1 ≤ n) :
+  ∃ G,
+    LongCyclePartite.saturated G (8 * m) ∧
+      LongCyclePartite.LowerPath.edgeCount G = 3 * n + 2 * m + 1 ∧
+        LongCyclePartite.LowerPath.edgeCount G < LongCyclePartite.FlowerBase.v2Count 3 n (8 * m)
+'LongCyclePartite.FlowerBase.flower_even_v2_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+LongCyclePartite.TwinTransfer.OddSubdivision.flower_odd_exact {m k n : Nat} (hm : 5 ≤ m) (odd : m % 2 = 1) (hk : 3 ≤ k)
+  (ub : k ≤ 6 * m) (hn : 4 * m ≤ n) :
+  (∃ G, LongCyclePartite.saturated G (8 * m - 1) ∧ LongCyclePartite.LowerPath.edgeCount G = k * n + 2 * m) ∧
+    ∀ (G : LongCyclePartite.HostSubgraph k n),
+      LongCyclePartite.saturated G (8 * m - 1) → k * n + 2 * m ≤ LongCyclePartite.LowerPath.edgeCount G
+'LongCyclePartite.TwinTransfer.OddSubdivision.flower_odd_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+LongCyclePartite.TwinTransfer.OddSubdivision.exact_33 {k n : Nat} (hk : 3 ≤ k) (ub : k ≤ 27) (hn : 18 ≤ n) :
+  (∃ G, LongCyclePartite.saturated G 33 ∧ LongCyclePartite.LowerPath.edgeCount G = k * n + 9) ∧
+    ∀ (G : LongCyclePartite.HostSubgraph k n),
+      LongCyclePartite.saturated G 33 → k * n + 9 ≤ LongCyclePartite.LowerPath.edgeCount G
+'LongCyclePartite.TwinTransfer.OddSubdivision.exact_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+LongCyclePartite.TwinTransfer.OddSubdivision.exact_53 {k n : Nat} (hk : 3 ≤ k) (ub : k ≤ 42) (hn : 28 ≤ n) :
+  (∃ G, LongCyclePartite.saturated G 53 ∧ LongCyclePartite.LowerPath.edgeCount G = k * n + 14) ∧
+    ∀ (G : LongCyclePartite.HostSubgraph k n),
+      LongCyclePartite.saturated G 53 → k * n + 14 ≤ LongCyclePartite.LowerPath.edgeCount G
+'LongCyclePartite.TwinTransfer.OddSubdivision.exact_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+LongCyclePartite.TwinTransfer.ResidueGap.exact_34 {n : Nat} (hn : 26 ≤ n) :
+  (∃ G, LongCyclePartite.saturated G 34 ∧ LongCyclePartite.LowerPath.edgeCount G = 3 * n + 10) ∧
+    ∀ (G : LongCyclePartite.HostSubgraph 3 n),
+      LongCyclePartite.saturated G 34 → 3 * n + 10 ≤ LongCyclePartite.LowerPath.edgeCount G
+'LongCyclePartite.TwinTransfer.ResidueGap.exact_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+LongCyclePartite.TwinTransfer.ResidueGap.exact_54 {n : Nat} (hn : 41 ≤ n) :
+  (∃ G, LongCyclePartite.saturated G 54 ∧ LongCyclePartite.LowerPath.edgeCount G = 3 * n + 15) ∧
+    ∀ (G : LongCyclePartite.HostSubgraph 3 n),
+      LongCyclePartite.saturated G 54 → 3 * n + 15 ≤ LongCyclePartite.LowerPath.edgeCount G
+'LongCyclePartite.TwinTransfer.ResidueGap.exact_54' depends on axioms: [propext, Classical.choice, Quot.sound]
+LongCyclePartite.TwinTransfer.ResidueGap.exact_34_v2_count {n : Nat} (hn : 26 ≤ n) :
+  LongCyclePartite.FlowerBase.v2Count 3 n 34 = 3 * n + 255
+'LongCyclePartite.TwinTransfer.ResidueGap.exact_34_v2_count' depends on axioms: [propext, Quot.sound]
+LongCyclePartite.TwinTransfer.ResidueGap.exact_54_v2_count {n : Nat} (hn : 41 ≤ n) :
+  LongCyclePartite.FlowerBase.v2Count 3 n 54 = 3 * n + 675
+'LongCyclePartite.TwinTransfer.ResidueGap.exact_54_v2_count' depends on axioms: [propext, Quot.sound]
+PASS Lean: 1203 modules, 476 reports (14 main-entry reports), 56 lint warnings.
+Independent check: verify_residue_fixed_words.py
+PASS 18 P 351 unique keys / routes; duplicate-vertex negative rejected.
+PASS 18 Q 486 unique keys / routes; duplicate-vertex negative rejected.
+PASS 28 P 861 unique keys / routes; duplicate-vertex negative rejected.
+PASS aggregate generator matches compiled source: P
+PASS 28 Q 1176 unique keys / routes; duplicate-vertex negative rejected.
+PASS aggregate generator matches compiled source: Q
+Independent check: flower_pump_check.py
+1053 literal paths independently verified; coverage exact.
+Both local strip templates verified under all 6 tip permutations.
+Independent check: flower_vertex_edge_check.py
+1416 literal marked vertex-edge paths independently verified; coverage exact.
+Independent check: even_twin_exact_probe.py 0
+L=20, n=14, twin=True: 48 edges; 540 missing; 0 failures; 67856 states.
+Independent check: even_twin_exact_probe.py 0 --negative
+L=20, n=14, twin=False: 47 edges; 541 missing; 4 failures; 41538 states.
+Negative-control sample: [((1, 0), (2, 0)), ((1, 3), (2, 0)), ((1, 9), (2, 0)), ((1, 10), (2, 0))]
+Independent check: even_twin_exact_probe.py 5
+L=40, n=29, twin=True: 98 edges; 2425 missing; 0 failures; 5733502 states.
+Parallel continuation peak aggregate job memory (committed bytes): 324296704.
+PASS independent checks, including intentional rejection controls.

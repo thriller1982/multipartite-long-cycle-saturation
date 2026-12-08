@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this proof package, cite it and identify the theorem and parameter range."
+title: "Long-cycle saturation in balanced complete multipartite graphs: lower bounds and exact families"
+type: software
+authors:
+  - family-names: thriller1982
+    orcid: "https://orcid.org/0009-0005-9968-512X"
+version: "1.0.0"
+keywords:
+  - saturation number
+  - balanced multipartite graph
+  - long cycles
+  - flower snark
+  - Lean

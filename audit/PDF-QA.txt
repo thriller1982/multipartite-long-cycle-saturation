@@ -1,0 +1,8 @@
+PASS English 5/5, Chinese 4/4.
+Both manuscripts: two offline MiKTeX XeLaTeX passes after the abstract clarification. At 105 DPI, page 1 of each manuscript was visually rechecked, and every remaining rendered page matched the prior individually reviewed raster byte for byte.
+Page numbers, margins, table alignment, mathematics, glyphs and bibliography checked. No clipping, overlap, missing-glyph, overfull-box or unresolved-reference diagnostic.
+Verified visible author thriller1982 and ORCID 0009-0005-9968-512X in both papers; PDF Author metadata matches. All fonts are embedded, subset and have Unicode mappings.
+Chinese log: three nonfatal LaTeX release-version notices from installed packages. No missing characters.
+Third-party fonts are not shipped as standalone files.
+576e66c3ee3fa45e34c42ee47775adc219af6108be015c30c0a2db0c35222f9c  paper-en.pdf
+df81ed87dec1943e736495e2a0083a2294cde1917f0f5658d6dbdc404193a59e  paper-zh.pdf

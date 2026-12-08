@@ -1,0 +1,80 @@
+import ResidueWords18P030
+import ResidueWords18P031
+import ResidueWords18P032
+import ResidueWords18P033
+import ResidueWords18P034
+import ResidueWords18P035
+
+namespace LongCyclePartite.TwinTransfer.ResidueGap.Concrete18
+
+theorem coverP5 (j : Fin 27) (low : 5<j.val) : pGoal base e5 j := by
+  have cases : j.val = 6 ∨ j.val = 7 ∨ j.val = 8 ∨ j.val = 9 ∨ j.val = 10 ∨ j.val = 11 ∨ j.val = 12 ∨ j.val = 13 ∨ j.val = 14 ∨ j.val = 15 ∨ j.val = 16 ∨ j.val = 17 ∨ j.val = 18 ∨ j.val = 19 ∨ j.val = 20 ∨ j.val = 21 ∨ j.val = 22 ∨ j.val = 23 ∨ j.val = 24 ∨ j.val = 25 ∨ j.val = 26 := by
+    have hi := j.isLt
+    have lo : 5 < j.val := low
+    omega
+  rcases cases with h|h|h|h|h|h|h|h|h|h|h|h|h|h|h|h|h|h|h|h|h
+  · have eq : j = e6 := Fin.ext h
+    rw [eq]
+    exact p5_6
+  · have eq : j = e7 := Fin.ext h
+    rw [eq]
+    exact p5_7
+  · have eq : j = e8 := Fin.ext h
+    rw [eq]
+    exact p5_8
+  · have eq : j = e9 := Fin.ext h
+    rw [eq]
+    exact p5_9
+  · have eq : j = e10 := Fin.ext h
+    rw [eq]
+    exact p5_10
+  · have eq : j = e11 := Fin.ext h
+    rw [eq]
+    exact p5_11
+  · have eq : j = e12 := Fin.ext h
+    rw [eq]
+    exact p5_12
+  · have eq : j = e13 := Fin.ext h
+    rw [eq]
+    exact p5_13
+  · have eq : j = e14 := Fin.ext h
+    rw [eq]
+    exact p5_14
+  · have eq : j = e15 := Fin.ext h
+    rw [eq]
+    exact p5_15
+  · have eq : j = e16 := Fin.ext h
+    rw [eq]
+    exact p5_16
+  · have eq : j = e17 := Fin.ext h
+    rw [eq]
+    exact p5_17
+  · have eq : j = e18 := Fin.ext h
+    rw [eq]
+    exact p5_18
+  · have eq : j = e19 := Fin.ext h
+    rw [eq]
+    exact p5_19
+  · have eq : j = e20 := Fin.ext h
+    rw [eq]
+    exact p5_20
+  · have eq : j = e21 := Fin.ext h
+    rw [eq]
+    exact p5_21
+  · have eq : j = e22 := Fin.ext h
+    rw [eq]
+    exact p5_22
+  · have eq : j = e23 := Fin.ext h
+    rw [eq]
+    exact p5_23
+  · have eq : j = e24 := Fin.ext h
+    rw [eq]
+    exact p5_24
+  · have eq : j = e25 := Fin.ext h
+    rw [eq]
+    exact p5_25
+  · have eq : j = e26 := Fin.ext h
+    rw [eq]
+    exact p5_26
+
+end LongCyclePartite.TwinTransfer.ResidueGap.Concrete18
